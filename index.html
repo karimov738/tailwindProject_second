@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tailwind Project</title>
+</head>
+
+<body>
+  <div class="header-bg bg-[url('/src/images/header-bg.jpg')] flex flex-col h-[1194px] bg-cover bg-bottom pb-270">
+    <!-- NAVBAR -->
+    <section class="navbar">
+      <div class="navbar-content flex justify-between container mx-auto py-12">
+        <!-- logo -->
+        <div class="nav-logo flex items-center gap-1">
+          <img src="/src/icons/logo.svg" alt="">
+          <span class="text-white text-3xl font-bold">Travellian</span>
+        </div>
+        <!-- links -->
+        <div class="nav-links flex items-center">
+          <ul class="flex gap-16">
+            <a class="text-white text-xl font-medium border-b-3 border-[#FF7757]" href="#">Home</a>
+            <a class="text-white text-xl font-normal" href="#">Explore</a>
+            <a class="text-white text-xl font-normal" href="#">Travel</a>
+            <a class="text-white text-xl font-normal" href="#">Blog</a>
+            <a class="text-white text-xl font-normal" href="#">Pricing</a>
+          </ul>
+        </div>
+        <!-- buttons -->
+        <div class="nav-buttons flex items-center gap-9">
+          <a class="text-white" href="#">Login</a>
+          <a class="btn-main text-white bg-[#FF7757] text-white text-xl font-normal px-8 py-5 rounded-xl" href="#">Signup</a>
+        </div>
+      </div>
+    </section>
+    <!-- SHOWCASE-->
+    <section class="showcase-text-area">
+      <div class="showcase-header text-[84px] w-1/2 text-white">
+        <span>Start your unforgettable journey with us.</span>
+      </div>
+      <div class="showcase-text text-white text-2xl pt-4">
+        <span>The best travel for your jouney begins now</span>
+      </div>
+    </section>
+  </div>
+
+
+
+
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
