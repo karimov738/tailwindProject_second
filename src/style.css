@@ -1,7 +1,7 @@
 /* (26.11.2026 kebu) */
-@import "tailwindcss";
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wdth,wght@0,85.4,900;1,85.4,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wdth,wght@0,85.4,900;1,85.4,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+@import "tailwindcss";
 
 
 @layer base {
@@ -15,17 +15,32 @@
 
   body {
     margin: 0;
-    font-family: Arial, sans-serif;
   }
 }
 
-/* простите Саидахмад ака мне пришлось нагадить в css */
+/* Простите, Саидахмад ака, мне пришлось нагадить в CSS */
+
 @layer components {
   .container {
     width: 100%;
     max-width: 1556px;
   }
 }
+
+.popular-destinations .header {
+  position: relative;
+  padding-bottom: 8px; /* Space between text and border */
+}
+
+.popular-destinations .header::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 350px;
+  border-bottom: 3px solid #FF7757;
+}
+
 
 
 

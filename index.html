@@ -7,11 +7,13 @@
   <title>Tailwind Project</title>
 </head>
 
-<body>
-  <div class="header-bg bg-[url('/src/images/header-bg.jpg')] flex flex-col h-[1194px] bg-cover bg-bottom pb-270">
+<body class="font-[Rubik]">
+
+  <div
+    class="header-bg bg-[url('/src/images/header-bg.jpg')] flex flex-col h-[1194px] bg-black/50 bg-blend-darken bg-cover bg-bottom pb-80">
     <!-- NAVBAR -->
-    <section class="navbar">
-      <div class="navbar-content flex justify-between container mx-auto py-12">
+    <section class="navbar px-8">
+      <div class="navbar-content flex justify-between container mx-auto py-8">
         <!-- logo -->
         <div class="nav-logo flex items-center gap-1">
           <img src="/src/icons/logo.svg" alt="">
@@ -20,7 +22,7 @@
         <!-- links -->
         <div class="nav-links flex items-center">
           <ul class="flex gap-16">
-            <a class="text-white text-xl font-medium border-b-3 border-[#FF7757]" href="#">Home</a>
+            <a class="text-white text-xl border-b-3 border-[#FF7757]" href="#">Home</a>
             <a class="text-white text-xl font-normal" href="#">Explore</a>
             <a class="text-white text-xl font-normal" href="#">Travel</a>
             <a class="text-white text-xl font-normal" href="#">Blog</a>
@@ -30,22 +32,172 @@
         <!-- buttons -->
         <div class="nav-buttons flex items-center gap-9">
           <a class="text-white" href="#">Login</a>
-          <a class="btn-main text-white bg-[#FF7757] text-white text-xl font-normal px-8 py-5 rounded-xl" href="#">Signup</a>
+          <a class="btn-main text-white bg-[#FF7757] text-white text-xl font-normal px-8 py-5 rounded-xl" href="#">Sign
+            up</a>
         </div>
       </div>
     </section>
+
     <!-- SHOWCASE-->
-    <section class="showcase-text-area">
-      <div class="showcase-header text-[84px] w-1/2 text-white">
-        <span>Start your unforgettable journey with us.</span>
+    <section class="showcase flex items-center container mx-auto">
+      <div class="grid gap-42">
+        <section class="showcase-text-area container mx-auto">
+          <div class="showcase-header text-[84px] w-1/2 text-white font-[Playfair_Display]">
+            <span>Start your unforgettable journey with us.</span>
+          </div>
+          <div class="showcase-text text-white text-2xl pt-4">
+            <span>The best travel for your jouney begins now</span>
+          </div>
+        </section>
+
+        <!-- DESTINATIONS -->
+        <section
+          class="destinations bg-white flex justify-end w-3/4 absolute left-0 translate-y-130 rounded-tr-[20px] rounded-br-[20px]">
+          <div class="dest-content flex justify-center py-18 pr-25 pl-6">
+            <ul class="grid grid-cols-4 grid-rows-1 gap-11">
+              <!-- destination -->
+              <li class="grid gap-3">
+                <div class="d-header text-[#767E86]">
+                  <span>DESTINATION</span>
+                </div>
+                <div class="d-value text-[#172432] border-b pb-2 text-xl">
+                  <span>Dubai</span>
+                </div>
+              </li>
+              <!-- person -->
+              <li class="grid gap-3">
+                <div class="d-header text-[#767E86]">
+                  <span>PERSON</span>
+                </div>
+                <div class="d-value text-[#172432] border-b pb-2 text-xl">
+                  <span>2</span>
+                </div>
+              </li>
+              <!-- check-in -->
+              <li class="grid gap-3">
+                <div class="d-header text-[#767E86]">
+                  <span>CHECK IN</span>
+                </div>
+                <div class="d-value flex justify-between text-[#172432] border-b pb-2 text-xl">
+                  <span>Sun, 17th Sep 2020</span>
+                  <img src="/src/icons/vector.svg" alt="">
+                </div>
+              </li>
+              <!-- check-out -->
+              <li class="grid gap-3">
+                <div class="d-header text-[#767E86]">
+                  <span>CHECK OUT</span>
+                </div>
+                <div class="d-value flex justify-between text-[#172432] border-b pb-2 text-xl">
+                  <span>Tue, 17th Oct 2020</span>
+                  <img src="/src/icons/vector.svg" alt="">
+                </div>
+              </li>
+            </ul>
+          </div>
+          <!-- button -->
+          <a class="flex items-center text-4xl justify-center gap-3 w-42 text-white bg-[#FF7757] font-normal font-[Playfair_Display] rounded-tr-[20px] rounded-br-[20px]"
+            href="#" class="btn-main">
+            Book<br>Now <img src="/src/icons/arrow.svg" alt="">
+          </a>
+        </section>
       </div>
-      <div class="showcase-text text-white text-2xl pt-4">
-        <span>The best travel for your jouney begins now</span>
-      </div>
+      <!-- slider -->
+      <section class="showcase-slider absolute right-20 translate-y-1/2">
+        <img src="/src/icons/Slider.svg" alt="">
+      </section>
     </section>
   </div>
 
-
+  <!-- POPULAR DESTINATIONS -->
+  <section class="popular-destinations container mx-auto flex flex-col py-35 gap-25">
+    <div class="flex justify-between w-1/1">
+      <!-- Text Area -->
+      <div class="grid gap-4">
+        <!-- header -->
+        <div class="header text-[64px] text-[#172432] font-[Playfair_Display]">
+          <span>Popular destinations</span>
+        </div>
+        <!-- text -->
+        <div class="text-2xl">
+          <span>Most popular destinations around the world, from historical places to natural wonders.</span>
+        </div>
+      </div>
+      <!-- Slider buttons -->
+      <div class="flex items-end gap-10">
+        <img class="w-15 h-16" src="/src/icons/black_btn.svg" alt="">
+        <img class="w-15 h-16" src="/src/icons/orange_btn.svg" alt="">
+      </div>
+    </div>
+  </section>
+  
+  <!-- Cards -->
+  <section class="flex gap-8 absolute left-45">
+    <!-- card 1 -->
+    <div
+      class="bg-[url('/src/images/monument_berlin.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px]">
+      <div class="grid gap-4">
+        <!-- header -->
+        <div class="text-white font-[Playfair_Display] text-[28px]">
+          <span>Monument of Berlin</span>
+        </div>
+        <!-- location -->
+        <div class="text-white text-2xl flex gap-4">
+          <span class="flex gap-4">
+            <img src="/src/icons/geolocation.svg" alt=""> Berlin, Germany
+          </span>
+        </div>
+      </div>
+    </div>
+    <!-- card 2 -->
+    <div
+      class="bg-[url('/src/images/millenium_bridge.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px]">
+      <div class="grid gap-4">
+        <!-- header -->
+        <div class="text-white font-[Playfair_Display] text-[28px]">
+          <span>Millennium Bridge</span>
+        </div>
+        <!-- location -->
+        <div class="text-white text-2xl flex gap-4">
+          <span class="flex gap-4">
+            <img src="/src/icons/geolocation.svg" alt=""> London, United Kingdom
+          </span>
+        </div>
+      </div>
+    </div>
+    <!-- card 3 -->
+    <div
+      class="bg-[url('/src/images/rialto_bridge.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px]">
+      <div class="grid gap-4">
+        <!-- header -->
+        <div class="text-white font-[Playfair_Display] text-[28px]">
+          <span>Rialto Bridge</span>
+        </div>
+        <!-- location -->
+        <div class="text-white text-2xl flex gap-4">
+          <span class="flex gap-4">
+            <img src="/src/icons/geolocation.svg" alt=""> Venice, Italy
+          </span>
+        </div>
+      </div>
+    </div>
+    <!-- card 4 -->
+    <div
+      class="bg-[url('/src/images/tagus_river.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px]">
+      <div class="grid gap-4">
+        <!-- header -->
+        <div class="text-white font-[Playfair_Display] text-[28px]">
+          <span>Monument of Berlin</span>
+        </div>
+        <!-- location -->
+        <div class="text-white text-2xl flex gap-4">
+          <span class="flex gap-4">
+            <img src="/src/icons/geolocation.svg" alt=""> Lisbon, Portugal
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
 
 
 
