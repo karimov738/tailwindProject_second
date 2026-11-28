@@ -1,5 +1,7 @@
 /* (26.11.2026 kebu) */
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wdth,wght@0,85.4,900;1,85.4,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wdth,wght@0,85.4,900;1,85.4,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
 
 @import "tailwindcss";
 
@@ -24,15 +26,18 @@
   .container {
     width: 100%;
     max-width: 1556px;
+    /* padding: 20px; */
   }
 }
 
-.popular-destinations .header {
+/* line under header */
+.header {
   position: relative;
-  padding-bottom: 8px; /* Space between text and border */
+  padding-bottom: 8px;
+  /* Space between text and border */
 }
 
-.popular-destinations .header::after {
+.header::after {
   content: "";
   position: absolute;
   bottom: 0;
@@ -41,6 +46,33 @@
   border-bottom: 3px solid #FF7757;
 }
 
+/* line under header (just for right side) */
+.header-right {
+  position: relative;
+  padding-bottom: 8px;
+  /* Space between text and border */
+}
+
+.header-right::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 50%;
+  border-bottom: 3px solid #FF7757;
+}
+
+.our-blog .header::after {
+  width: 150px;
+}
+
+.gallery .header::after {
+  width: 280px;
+}
+
+.trip .header::after {
+  width: 270px;
+}
 
 
 

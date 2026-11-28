@@ -7,12 +7,12 @@
   <title>Tailwind Project</title>
 </head>
 
-<body class="font-[Rubik]">
+<body class="font-[Rubik] overflow-x-hidden">
 
   <div
     class="header-bg bg-[url('/src/images/header-bg.jpg')] flex flex-col h-[1194px] bg-black/50 bg-blend-darken bg-cover bg-bottom pb-80">
     <!-- NAVBAR -->
-    <section class="navbar px-8">
+    <section class="navbar">
       <div class="navbar-content flex justify-between container mx-auto py-8">
         <!-- logo -->
         <div class="nav-logo flex items-center gap-1">
@@ -119,7 +119,7 @@
           <span>Popular destinations</span>
         </div>
         <!-- text -->
-        <div class="text-2xl">
+        <div class="text-2xl text-[#767E86]">
           <span>Most popular destinations around the world, from historical places to natural wonders.</span>
         </div>
       </div>
@@ -130,8 +130,8 @@
       </div>
     </div>
   </section>
-  
-  <!-- Cards -->
+
+  <!-- CARDS -->
   <section class="flex gap-8 absolute left-45">
     <!-- card 1 -->
     <div
@@ -187,7 +187,7 @@
       <div class="grid gap-4">
         <!-- header -->
         <div class="text-white font-[Playfair_Display] text-[28px]">
-          <span>Monument of Berlin</span>
+          <span>Tagus River</span>
         </div>
         <!-- location -->
         <div class="text-white text-2xl flex gap-4">
@@ -199,8 +199,391 @@
     </div>
   </section>
 
+  <!-- SPECIAL OFFER -->
+  <section class="popular-destinations container mx-auto flex flex-col mt-170 py-25 gap-25">
+    <div class="flex justify-between w-1/1">
+      <!-- Slider buttons -->
+      <div class="flex items-end gap-10">
+        <img class="w-15 h-16" src="/src/icons/black_btn.svg" alt="">
+        <img class="w-15 h-16" src="/src/icons/orange_btn.svg" alt="">
+      </div>
+      <!-- Text Area -->
+      <div class="grid gap-4">
+        <!-- header -->
+        <div class="header-right flex justify-end text-[64px] text-[#172432] font-[Playfair_Display]">
+          <span>Special Offer</span>
+        </div>
+        <!-- text -->
+        <div class="text-2xl text-[#767E86]">
+          <span>Check out our special offer and discounts</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFER CARDS -->
+  <section class="flex justify-between container mx-auto pb-35">
+
+    <!-- Card 1-->
+    <div class="flex flex-col w-[496px] h-[628px] bg-[#FFF8F1] rounded-[26px]">
+      <!-- card bg-->
+      <div class="bg-[url('/src/images/lisbon.jpg')] bg-cover bg-center h-45/100 rounded-tl-[26px] rounded-tr-[26px]">
+      </div>
+      <!-- card cover -->
+      <div class="px-6 py-10 grid gap-6">
+        <!-- location und rating-->
+        <div class="grid gap-2 text-[28px] font-[Mulish]">
+          <span>Lisbon, Portugal</span>
+          <img src="/src/icons/Rating.svg" alt="">
+        </div>
+        <!-- text -->
+        <div class="text-[#172432] text-lg">
+          <span>5 nights and 4 days in 5 star hotel, breakfast and lunch included. Very popular during the renaissance.
+            Passage and going through the cites of the world in classical literature.
+          </span>
+        </div>
+        <!-- price and button -->
+        <div class="flex justify-between items-center">
+          <div class="flex items-center gap-2">
+            <span class="text-xl text-[#767E86]">From</span>
+            <span class="text-[40px] text-[#FF7757]">€500</span>
+          </div>
+          <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white" href="#">DETAILS</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2-->
+    <div class="flex flex-col w-[496px] h-[628px] bg-[#FFF8F1] rounded-[26px]">
+      <!-- card bg-->
+      <div class="bg-[url('/src/images/athens.jpg')] bg-cover bg-center h-45/100 rounded-tl-[26px] rounded-tr-[26px]">
+      </div>
+      <!-- card cover -->
+      <div class="px-6 py-10 grid gap-6">
+        <!-- location und rating-->
+        <div class="grid gap-2 text-[28px] font-[Mulish]">
+          <span>Athens, Greece</span>
+          <img src="/src/icons/Rating.svg" alt="">
+        </div>
+        <!-- text -->
+        <div class="text-[#172432] text-lg">
+          <span>5 nights and 4 days in 5 star hotel, breakfast and lunch included. Very popular during the renaissance.
+            Passage and going through the cites of the world in classical literature.
+          </span>
+        </div>
+        <!-- price and button -->
+        <div class="flex justify-between items-center">
+          <div class="flex items-center gap-2">
+            <span class="text-xl text-[#767E86]">From</span>
+            <span class="text-[40px] text-[#FF7757]">€800</span>
+          </div>
+          <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white" href="#">DETAILS</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3-->
+    <div class="flex flex-col w-[496px] h-[628px] bg-[#FFF8F1] rounded-[26px]">
+      <!-- card bg-->
+      <div class="bg-[url('/src/images/rome.jpg')] bg-cover bg-center h-45/100 rounded-tl-[26px] rounded-tr-[26px]">
+      </div>
+      <!-- card cover -->
+      <div class="px-6 py-10 grid gap-6">
+        <!-- location und rating-->
+        <div class="grid gap-2 text-[28px] font-[Mulish]">
+          <span>Rome, Italy</span>
+          <img src="/src/icons/Rating.svg" alt="">
+        </div>
+        <!-- text -->
+        <div class="text-[#172432] text-lg">
+          <span>5 nights and 4 days in 5 star hotel, breakfast and lunch included. Very popular during the renaissance.
+            Passage and going through the cites of the world in classical literature.
+          </span>
+        </div>
+        <!-- price and button -->
+        <div class="flex justify-between items-center">
+          <div class="flex items-center gap-2">
+            <span class="text-xl text-[#767E86]">From</span>
+            <span class="text-[40px] text-[#FF7757]">€750</span>
+          </div>
+          <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white" href="#">DETAILS</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR BLOG -->
+  <section class="our-blog container mx-auto flex flex-col py-35 gap-25">
+    <!-- Text Area -->
+    <div class="flex justify-between w-1/1">
+      <div class="grid gap-4">
+        <!-- header -->
+        <div class="header text-[64px] text-[#172432] font-[Playfair_Display]">
+          <span>Our Blog</span>
+        </div>
+        <!-- text -->
+        <div class="text-2xl text-[#767E86]">
+          <span>An insight the incredible experience in the world</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- image and text -->
+    <div class="flex items-center gap-8">
+      <!-- img -->
+      <div class="w-1/2">
+        <img class="rounded-[26px]" src="src/images/italy.jpg" alt="">
+      </div>
+      <!-- right text -->
+      <div class="w-1/2 grid gap-6">
+        <!-- header -->
+        <div class="text-[54px] text-[#172432] font-[Playfair_Display]">
+          <span>Beautiful Italy <br>Let’s travel</span>
+        </div>
+        <!-- text -->
+        <div class="text-2xl/13 text-[#172432]">
+          <span>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born
+            and I will give you a complete account of the system and expound the actual teachings of the great explorer
+            of the truth, the master- builder of human happiness. No one rejects, dislike, or avoids plasure itself,
+            because it is pleasure, but because those who do not know how to pursue pleasure rationally encounter
+            consequences that are extremly painful. Nor again is there anyone who loves or pursues.
+          </span>
+        </div>
+        <!-- button -->
+        <a class="flex gap-5 text-2xl/13 text-[#FF7757]" href="#">
+          Read More <img src="/src/icons/arow_orange.svg" alt="">
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRIP PLANNERS -->
+  <section class="w-full overflow-hidden py-35">
+    <div class="max-w-[1556px] w-full mx-auto px-6">
+      <!-- trip content -->
+      <div class="flex items-center gap-10 w-35/100">
+        <!-- left content -->
+        <div class="flex flex-col gap-10">
+          <div class="flex flex-col gap-8">
+            <div class="header text-[64px] text-[#172432] font-[Playfair_Display]">
+              <span>Trip Planners</span>
+            </div>
+            <div class="text-lg text-[#767E86]">
+              <span>20 years from now you will be more disappointed by the things that you didn’t do. Stop regretting
+                and
+                start travelling, start throwing off the bowlines.
+              </span>
+            </div>
+          </div>
+          <!-- fcknig button -->
+          <div class="relative flex w-[218px] h-[91px]">
+            <div class="bg-[#172432] w-11 h-11 absolute"></div>
+            <a class="bg-[#FF7757] text-lg p-5 rounded-xl absolute top-[10px] left-3 text-white" href="#">View all trip
+              plans</a>
+            <div class="bg-[#767E86] w-11 h-11 absolute -z-1 right-0 bottom-0"></div>
+          </div>
+        </div>
+        <!-- gallery -->
+        <div class="flex-1 min-w-0 overflow-visible">
+          <div class="flex gap-5 w-max items-center">
+            <!-- picture 1 -->
+            <div>
+              <img class="w-75 h-100 object-cover rounded-[26px] brightness-80" src="/src/images/colizeum.jpg" alt="">
+            </div>
+            <!-- picture 2 -->
+            <div>
+              <img class="w-75 h-100 object-cover rounded-[26px] brightness-80" src="/src/images/eifel.jpg" alt="">
+              <!-- tour info -->
+              <div class="py-5 grid gap-3 text-[#172432]">
+                <!-- guide price -->
+                <div class="flex justify-between text-lg">
+                  <span>Guided Tour</span>
+                  <span>€99/Day</span>
+                </div>
+                <!-- city -->
+                <div class="text-[28px] font-semibold font-[Playfair_Display]">
+                  <span>Paris City Tour</span>
+                </div>
+                <!-- rating and info -->
+                <div class="flex justify-between text-lg">
+                  <img src="src/icons/Rating.svg" alt="">
+                  <span>7 Days tour</span>
+                </div>
+              </div>
+            </div>
+            <!-- picture 3 -->
+            <div>
+              <img class="w-75 h-100 object-cover rounded-[26px] brightness-80" src="/src/images/florian.jpg" alt="">
+            </div>
+            <!-- picture 4 -->
+            <div>
+              <img class="w-75 h-100 object-cover rounded-[26px] brightness-80" src="/src/images/statue.jpg" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTINATION GALLERY -->
+  <section class="gallery container mx-auto flex flex-col py-35 gap-25">
+    <!-- top -->
+    <div class="flex justify-between w-1/1">
+      <!-- Text Area -->
+      <div class="grid gap-4">
+        <!-- header -->
+        <div class="header text-[64px] text-[#172432] font-[Playfair_Display]">
+          <span>Destination Gallery</span>
+        </div>
+        <!-- text -->
+        <div class="text-2xl text-[#767E86]">
+          <span>Our photo gallery on trip</span>
+        </div>
+      </div>
+      <!-- Slider buttons -->
+      <div class="flex items-end gap-10">
+        <img class="w-15 h-16" src="/src/icons/black_btn.svg" alt="">
+        <img class="w-15 h-16" src="/src/icons/orange_btn.svg" alt="">
+      </div>
+    </div>
+    <!-- gallery -->
+    <div class="flex items-center justify-between gap-8">
+      <!-- picture 1 -->
+      <div class="w-1/4">
+        <img class="w-full h-142 object-cover rounded-[26px] brightness-80" src="src/images/guy_in_gallery.jpg" alt="">
+      </div>
+      <!-- picture 2 -->
+      <div class="w-1/4 pb-18">
+        <img class="w-full h-142 object-cover rounded-[26px] brightness-80" src="src/images/happy_couple.jpg" alt="">
+      </div>
+      <!-- picture 3 -->
+      <div class="w-1/4">
+        <img class="w-full h-142 object-cover rounded-[26px] brightness-80" src="src/images/narrow_street.jpg" alt="">
+      </div>
+      <!-- picture 4 -->
+      <div class="w-1/4">
+        <img class="w-full h-142 object-cover rounded-[26px] brightness-80" src="src/images/photographer.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAVELERS EXPERIENCE -->
+  <section class="w-full overflow-hidden py-35">
+    <div class="max-w-[1556px] w-full mx-auto px-6">
+      <!-- по сути можно использовать container, но это не необязательно и усложняет задачу-->
+      <!-- Text Area -->
+      <div class="flex justify-between w-1/1">
+        <div class="grid gap-4">
+          <!-- header -->
+          <div class="header text-[64px] text-[#172432] font-[Playfair_Display]">
+            <span>Traveler’s Experiences</span>
+          </div>
+          <!-- text -->
+          <div class="text-2xl text-[#767E86]">
+            <span>Here some awesome feedback from our travelers</span>
+          </div>
+        </div>
+      </div>
+      <!-- Travelers -->
+      <div class="flex-1 min-w-0 overflow-visible pt-40 pb-40">
+        <div class="flex gap-5 w-max items-center justify-between">
+          <!-- person 1 -->
+          <div class="w-166 relative">
+            <div class="px-10 absolute -top-15">
+              <img class="w-25 h-25 rounded-full" src="/src/images/latin_guy.png" alt="">
+            </div>
+            <!-- text area -->
+            <div class="flex flex-col gap-5 text-[#767E86] bg-[#F5F6F7] px-10 pt-15 pb-10 rounded-xl">
+              <!-- text -->
+              <div class="text-lg">
+                <span>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was
+                  born and I will give you a complete account of the system and expound the actual teachings of the
+                  great explorer of the truth, the master- builder of human happiness.
+                </span>
+              </div>
+              <!-- rating -->
+              <div>
+                <img src="/src/icons/Rating.svg" alt="">
+              </div>
+              <!-- info -->
+              <div class="flex flex-col">
+                <span class="text-2xl">John Doe</span>
+                <span class="text-lg">Accountant</span>
+              </div>
+            </div>
+          </div>
+          <!-- person 2 -->
+          <div class="w-166 relative">
+            <div class="px-10 absolute -top-15">
+              <img class="w-25 h-25 rounded-full" src="/src/images/kim_chen_un.png" alt="">
+            </div>
+            <!-- text area -->
+            <div class="flex flex-col gap-5 text-[#767E86] bg-[#F5F6F7] px-10 pt-15 pb-10 rounded-xl">
+              <!-- text -->
+              <div class="text-lg">
+                <span>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was
+                  born and I will give you a complete account of the system and expound the actual teachings of the
+                  great explorer of the truth, the master- builder of human happiness.
+                </span>
+              </div>
+              <!-- rating -->
+              <div>
+                <img src="/src/icons/Rating.svg" alt="">
+              </div>
+              <!-- info -->
+              <div class="flex flex-col">
+                <span class="text-2xl">John Smith</span>
+                <span class="text-lg">Journalist, HWO News</span>
+              </div>
+            </div>
+          </div>
+          <!-- person 3 -->
+          <div class="w-166 relative">
+            <div class="px-10 absolute -top-15">
+              <img class="w-25 h-25 rounded-full" src="/src/images/nastya.png" alt="">
+            </div>
+            <!-- text area -->
+            <div class="flex flex-col gap-5 text-[#767E86] bg-[#F5F6F7] px-10 pt-15 pb-10 rounded-xl">
+              <!-- text -->
+              <div class="text-lg">
+                <span>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was
+                  born and I will give you a complete account of the system and expound the actual teachings of the
+                  great explorer of the truth, the master- builder of human happiness.
+                </span>
+              </div>
+              <!-- rating -->
+              <div>
+                <img src="/src/icons/Rating.svg" alt="">
+              </div>
+              <!-- info -->
+              <div class="flex flex-col">
+                <span class="text-2xl">Tamara Bellis</span>
+                <span class="text-lg">Managing Director, JTH</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Slider buttons -->
+      <div class="flex items-end gap-10 justify-end">
+        <img class="w-15 h-16" src="/src/icons/black_btn.svg" alt="">
+        <img class="w-15 h-16" src="/src/icons/orange_btn.svg" alt="">
+      </div>
+    </div>
+  </section>
 
 
+
+
+
+
+
+  <!-- just js 
+   
+  
+
+
+  -->
   <script type="module" src="/src/main.js"></script>
 </body>
 
