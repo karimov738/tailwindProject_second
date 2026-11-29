@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
   <title>Tailwind Project</title>
 </head>
 
@@ -15,9 +16,8 @@
     <section class="navbar">
       <div class="navbar-content flex justify-between container mx-auto py-8">
         <!-- logo -->
-        <div class="nav-logo flex items-center gap-1">
-          <img src="/src/icons/logo.svg" alt="">
-          <span class="text-white text-3xl font-bold">Travellian</span>
+        <div class="flex items-center">
+          <img src="/src/icons/main_logo.svg" alt="">
         </div>
         <!-- links -->
         <div class="nav-links flex items-center">
@@ -110,98 +110,103 @@
   </div>
 
   <!-- POPULAR DESTINATIONS -->
-  <section class="popular-destinations container mx-auto flex flex-col py-35 gap-25">
-    <div class="flex justify-between w-1/1">
+  <section class="w-full overflow-hidden pt-35">
+    <div class="max-w-[1556px] w-full mx-auto px-6">
+      <!-- по сути можно использовать container, но это не необязательно, и усложняет задачу-->
       <!-- Text Area -->
-      <div class="grid gap-4">
-        <!-- header -->
-        <div class="header text-[64px] text-[#172432] font-[Playfair_Display]">
-          <span>Popular destinations</span>
+      <div class="flex justify-between w-1/1">
+        <div class="grid gap-4">
+          <!-- header -->
+          <div class="header text-[64px] text-[#172432] font-[Playfair_Display]">
+            <span>Traveler’s Experiences</span>
+          </div>
+          <!-- text -->
+          <div class="text-2xl text-[#767E86]">
+            <span>Here some awesome feedback from our travelers</span>
+          </div>
         </div>
-        <!-- text -->
-        <div class="text-2xl text-[#767E86]">
-          <span>Most popular destinations around the world, from historical places to natural wonders.</span>
-        </div>
-      </div>
-      <!-- Slider buttons -->
-      <div class="flex items-end gap-10">
-        <img class="w-15 h-16" src="/src/icons/black_btn.svg" alt="">
-        <img class="w-15 h-16" src="/src/icons/orange_btn.svg" alt="">
-      </div>
-    </div>
-  </section>
-
-  <!-- CARDS -->
-  <section class="flex gap-8 absolute left-45">
-    <!-- card 1 -->
-    <div
-      class="bg-[url('/src/images/monument_berlin.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px]">
-      <div class="grid gap-4">
-        <!-- header -->
-        <div class="text-white font-[Playfair_Display] text-[28px]">
-          <span>Monument of Berlin</span>
-        </div>
-        <!-- location -->
-        <div class="text-white text-2xl flex gap-4">
-          <span class="flex gap-4">
-            <img src="/src/icons/geolocation.svg" alt=""> Berlin, Germany
-          </span>
+        <!-- Slider buttons -->
+        <div class="flex items-end gap-10 justify-end">
+          <img class="w-15 h-16" src="/src/icons/black_btn.svg" alt="">
+          <img class="w-15 h-16" src="/src/icons/orange_btn.svg" alt="">
         </div>
       </div>
-    </div>
-    <!-- card 2 -->
-    <div
-      class="bg-[url('/src/images/millenium_bridge.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px]">
-      <div class="grid gap-4">
-        <!-- header -->
-        <div class="text-white font-[Playfair_Display] text-[28px]">
-          <span>Millennium Bridge</span>
-        </div>
-        <!-- location -->
-        <div class="text-white text-2xl flex gap-4">
-          <span class="flex gap-4">
-            <img src="/src/icons/geolocation.svg" alt=""> London, United Kingdom
-          </span>
+      <!-- Travelers -->
+      <div class="flex-1 min-w-0 overflow-visible pt-40 pb-40">
+        <div class="flex gap-5 w-max items-center justify-between">
+          <section class="flex gap-8 left-45">
+            <!-- card 1 -->
+            <div
+              class="bg-[url('/src/images/monument_berlin.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px]">
+              <div class="grid gap-4">
+                <!-- header -->
+                <div class="text-white font-[Playfair_Display] text-[28px]">
+                  <span>Monument of Berlin</span>
+                </div>
+                <!-- location -->
+                <div class="text-white text-2xl flex gap-4">
+                  <span class="flex gap-4">
+                    <img src="/src/icons/geolocation.svg" alt=""> Berlin, Germany
+                  </span>
+                </div>
+              </div>
+            </div>
+            <!-- card 2 -->
+            <div
+              class="bg-[url('/src/images/millenium_bridge.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px]">
+              <div class="grid gap-4">
+                <!-- header -->
+                <div class="text-white font-[Playfair_Display] text-[28px]">
+                  <span>Millennium Bridge</span>
+                </div>
+                <!-- location -->
+                <div class="text-white text-2xl flex gap-4">
+                  <span class="flex gap-4">
+                    <img src="/src/icons/geolocation.svg" alt=""> London, United Kingdom
+                  </span>
+                </div>
+              </div>
+            </div>
+            <!-- card 3 -->
+            <div
+              class="bg-[url('/src/images/rialto_bridge.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px]">
+              <div class="grid gap-4">
+                <!-- header -->
+                <div class="text-white font-[Playfair_Display] text-[28px]">
+                  <span>Rialto Bridge</span>
+                </div>
+                <!-- location -->
+                <div class="text-white text-2xl flex gap-4">
+                  <span class="flex gap-4">
+                    <img src="/src/icons/geolocation.svg" alt=""> Venice, Italy
+                  </span>
+                </div>
+              </div>
+            </div>
+            <!-- card 4 -->
+            <div
+              class="bg-[url('/src/images/tagus_river.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px]">
+              <div class="grid gap-4">
+                <!-- header -->
+                <div class="text-white font-[Playfair_Display] text-[28px]">
+                  <span>Tagus River</span>
+                </div>
+                <!-- location -->
+                <div class="text-white text-2xl flex gap-4">
+                  <span class="flex gap-4">
+                    <img src="/src/icons/geolocation.svg" alt=""> Lisbon, Portugal
+                  </span>
+                </div>
+              </div>
+            </div>
+          </section>
         </div>
       </div>
-    </div>
-    <!-- card 3 -->
-    <div
-      class="bg-[url('/src/images/rialto_bridge.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px]">
-      <div class="grid gap-4">
-        <!-- header -->
-        <div class="text-white font-[Playfair_Display] text-[28px]">
-          <span>Rialto Bridge</span>
-        </div>
-        <!-- location -->
-        <div class="text-white text-2xl flex gap-4">
-          <span class="flex gap-4">
-            <img src="/src/icons/geolocation.svg" alt=""> Venice, Italy
-          </span>
-        </div>
-      </div>
-    </div>
-    <!-- card 4 -->
-    <div
-      class="bg-[url('/src/images/tagus_river.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px]">
-      <div class="grid gap-4">
-        <!-- header -->
-        <div class="text-white font-[Playfair_Display] text-[28px]">
-          <span>Tagus River</span>
-        </div>
-        <!-- location -->
-        <div class="text-white text-2xl flex gap-4">
-          <span class="flex gap-4">
-            <img src="/src/icons/geolocation.svg" alt=""> Lisbon, Portugal
-          </span>
-        </div>
-      </div>
-    </div>
   </section>
 
   <!-- SPECIAL OFFER -->
-  <section class="popular-destinations container mx-auto flex flex-col mt-170 py-25 gap-25">
-    <div class="flex justify-between w-1/1">
+  <section class="popular-destinations container mx-auto flex flex-col py-25 gap-25">
+    <div class="flex justify-between w-full">
       <!-- Slider buttons -->
       <div class="flex items-end gap-10">
         <img class="w-15 h-16" src="/src/icons/black_btn.svg" alt="">
@@ -572,8 +577,81 @@
     </div>
   </section>
 
+  <!-- FOOTER SECTION -->
+  <section class="bg-[#172432] pt-60 pb-35 relative flex justify-center">
+    <!-- our newstletter -->
+    <div
+      class="flex justify-center py-15 px-20 absolute -top-25 bg-white rounded-[26px] gap-25 shadow-[0px_0px_4px_0px_#0000004D]">
+      <!-- header -->
+      <div>
+        <span class="text-[64px] text-[#767E86] font-[Playfair_Display]">Our Newsletter</span>
+      </div>
+      <!-- right email form -->
+      <div class="flex items-end gap-8 h-28">
+        <!-- form -->
+        <form class="flex flex-col justify-between h-full">
+          <label class="text-[#767E86] text-xl">Email</label>
+          <input class="w-93 bg-[#FFE8D4] px-6 pl-10 h-18 rounded-xl text-[#FF7757]" type="email"
+            placeholder="Enter your email">
+        </form>
+        <!-- button -->
+        <div class="mb-5">
+          <a class="bg-[#FF7757] py-6 px-9 text-xl text-white rounded-xl" href="#">Subscribe</a>
+        </div>
+      </div>
+    </div>
+    <!-- footer content -->
+    <div class="container mx-auto flex justify-between text-white">
+      <!-- logo -->
+      <div class="flex flex-col gap-4">
+        <img src="/src/icons/main_logo.svg" alt="">
+        <div class="text-sm">
+          <span>Copyright © Travellian 2020 All rights reserved</span>
+        </div>
+      </div>
+      <!-- menu -->
+      <div class="grid gap-4">
+        <span class="text-2xl font-medium">Menu</span>
+        <ul class="text-lg grid gap-3">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Explore</a></li>
+          <li><a href="#">Travel</a></li>
+          <li><a href="#">BLog</a></li>
+          <li><a href="#">Pricing</a></li>
+        </ul>
+      </div>
+      <!-- information -->
+      <div class="flex flex-col gap-4">
+        <span class="text-2xl font-medium">Information</span>
+        <ul class="text-lg grid gap-3">
+          <li><a href="#">Destination</a></li>
+          <li><a href="#">Supports</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Privacy</a></li>
+        </ul>
+      </div>
+      <!-- contact info -->
+      <div class="flex flex-col gap-4">
+        <span class="text-2xl font-medium">Contact Info</span>
+        <ul class="text-lg grid gap-3">
+          <li><a href="#">+123 456 789</a></li>
+          <li><a href="#">info@travellian.com</a></li>
+          <li><a href="#">1245, New Yourk, USA</a></li>
+        </ul>
+      </div>
+      <!-- follo us -->
+      <div class="flex flex-col gap-4">
+        <span class="text-2xl font-medium">Follow us on</span>
+        <div class="flex justify-between gap-5">
+          <i class="fa-brands fa-facebook text-[34px]"></i>
+          <i class="fa-brands fa-pinterest text-[34px]"></i>
+          <i class="fa-brands fa-instagram text-[34px]"></i>
+          <i class="fa-brands fa-twitter text-[34px]"></i>
+        </div>
+      </div>
+    </div>
 
-
+  </section>
 
 
 
