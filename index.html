@@ -9,38 +9,42 @@
 </head>
 
 <body class="font-[Rubik] overflow-x-hidden">
-
+  <!-- HEADER SECTION -->
   <div
-    class="header-bg bg-[url('/src/images/header-bg.jpg')] flex flex-col h-[1194px] bg-black/50 bg-blend-darken bg-cover bg-bottom pb-80">
-    <!-- NAVBAR -->
-    <section class="navbar">
-      <div class="navbar-content flex justify-between container mx-auto py-8">
-        <!-- logo -->
-        <div class="flex items-center">
-          <img src="/src/icons/main_logo.svg" alt="">
-        </div>
-        <!-- links -->
-        <div class="nav-links flex items-center">
-          <ul class="flex gap-16">
-            <a class="text-white text-xl border-b-3 border-[#FF7757]" href="#">Home</a>
-            <a class="text-white text-xl font-normal" href="#">Explore</a>
-            <a class="text-white text-xl font-normal" href="#">Travel</a>
-            <a class="text-white text-xl font-normal" href="#">Blog</a>
-            <a class="text-white text-xl font-normal" href="#">Pricing</a>
-          </ul>
-        </div>
-        <!-- buttons -->
-        <div class="nav-buttons flex items-center gap-9">
-          <a class="text-white" href="#">Login</a>
-          <a class="btn-main text-white bg-[#FF7757] text-white text-xl font-normal px-8 py-5 rounded-xl" href="#">Sign
-            up</a>
-        </div>
-      </div>
-    </section>
+    class="header-bg bg-[url('/src/images/header-bg.jpg')] flex flex-col h-[1194px] bg-black/50 bg-blend-darken bg-cover bg-bottom">
+    <!-- Общий контейнер сайта -->
+    <div class="max-w-[1556px] w-full mx-auto px-6">
 
-    <!-- SHOWCASE-->
-    <section class="showcase flex items-center container mx-auto">
-      <div class="grid gap-42">
+      <!-- NAVBAR -->
+      <nav class="navbar">
+        <div class="navbar-content flex justify-between container mx-auto py-8">
+          <!-- logo -->
+          <div class="flex items-center">
+            <img src="/src/icons/main_logo.svg" alt="">
+          </div>
+          <!-- links -->
+          <div class="nav-links flex items-center max-lg:hidden">
+            <ul class="flex gap-8">
+              <a class="text-white text-xl font-medium border-b-3 border-[#FF7757]" href="#">Home</a>
+              <a class="text-white text-xl" href="#">Explore</a>
+              <a class="text-white text-xl" href="#">Travel</a>
+              <a class="text-white text-xl" href="#">Blog</a>
+              <a class="text-white text-xl" href="#">Pricing</a>
+            </ul>
+          </div>
+          <!-- buttons -->
+          <div class="nav-buttons flex items-center gap-9 max-lg:hidden">
+            <a class="text-white text-xl" href="#">Login</a>
+            <a class="btn-main text-white bg-[#FF7757] text-white text-xl font-normal px-8 py-5 rounded-xl"
+              href="#">Sign
+              up</a>
+          </div>
+          <img class="hidden max-lg:flex cursor-pointer" src="/src/icons/hamburger.svg" alt="">
+        </div>
+      </nav>
+
+      <!-- SHOWCASE-->
+      <div class="showcase flex items-center">
         <section class="showcase-text-area container mx-auto">
           <div class="showcase-header text-[84px] w-1/2 text-white font-[Playfair_Display]">
             <span>Start your unforgettable journey with us.</span>
@@ -49,13 +53,20 @@
             <span>The best travel for your jouney begins now</span>
           </div>
         </section>
+      </div>
+    </div>
 
-        <!-- DESTINATIONS -->
-        <section
-          class="destinations bg-white flex justify-end w-3/4 absolute left-0 translate-y-130 rounded-tr-[20px] rounded-br-[20px]">
-          <div class="dest-content flex justify-center py-18 pr-25 pl-6">
+    <!-- DESTINATIONS SECTION -->
+    <section class="relative w-full">
+
+      <!-- white bg -->
+      <div class="absolute left-0 top-0 w-3/4 h-full bg-white"></div>
+      <div class="relative max-w-[1556px] w-full mx-auto px-6">
+        <div class="flex items-stretch">
+          <!-- Destination content -->
+          <div class="dest-content flex-1 min-w-0 flex py-18 pr-25">
             <ul class="grid grid-cols-4 grid-rows-1 gap-11">
-              <!-- destination -->
+              <!-- Destination -->
               <li class="grid gap-3">
                 <div class="d-header text-[#767E86]">
                   <span>DESTINATION</span>
@@ -64,7 +75,7 @@
                   <span>Dubai</span>
                 </div>
               </li>
-              <!-- person -->
+              <!-- Person -->
               <li class="grid gap-3">
                 <div class="d-header text-[#767E86]">
                   <span>PERSON</span>
@@ -73,7 +84,8 @@
                   <span>2</span>
                 </div>
               </li>
-              <!-- check-in -->
+
+              <!-- Check-in -->
               <li class="grid gap-3">
                 <div class="d-header text-[#767E86]">
                   <span>CHECK IN</span>
@@ -83,7 +95,8 @@
                   <img src="/src/icons/vector.svg" alt="">
                 </div>
               </li>
-              <!-- check-out -->
+
+              <!-- Check-out -->
               <li class="grid gap-3">
                 <div class="d-header text-[#767E86]">
                   <span>CHECK OUT</span>
@@ -95,19 +108,21 @@
               </li>
             </ul>
           </div>
-          <!-- button -->
-          <a class="flex items-center text-4xl justify-center gap-3 w-42 text-white bg-[#FF7757] font-normal font-[Playfair_Display] rounded-tr-[20px] rounded-br-[20px]"
-            href="#" class="btn-main">
-            Book<br>Now <img src="/src/icons/arrow.svg" alt="">
+
+          <!-- Book button -->
+          <a href="#" class="flex items-center justify-center gap-3 w-42 shrink-0 text-4xl text-white bg-[#FF7757] font-normal font-[Playfair_Display] rounded-tr-[20px] rounded-br-[20px]">
+            Book<br>Now
+            <img src="/src/icons/arrow.svg" alt="">
           </a>
-        </section>
+        </div>
       </div>
-      <!-- slider -->
-      <section class="showcase-slider absolute right-20 translate-y-1/2">
-        <img src="/src/icons/Slider.svg" alt="">
-      </section>
+    </section>
+    <!-- Slider buttons -->
+    <section class="showcase-slider absolute right-20 translate-y-1/2">
+      <img src="/src/icons/Slider.svg" alt="">
     </section>
   </div>
+
 
   <!-- POPULAR DESTINATIONS -->
   <section class="w-full overflow-hidden pt-35">
@@ -134,10 +149,10 @@
       <!-- Travelers -->
       <div class="flex-1 min-w-0 overflow-visible pt-40 pb-40">
         <div class="flex gap-5 w-max items-center justify-between">
-          <section class="flex gap-8 left-45">
+          <section class="flex gap-8 relative">
             <!-- card 1 -->
             <div
-              class="bg-[url('/src/images/monument_berlin.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px]">
+              class="bg-[url('/src/images/monument_berlin.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px] absolute">
               <div class="grid gap-4">
                 <!-- header -->
                 <div class="text-white font-[Playfair_Display] text-[28px]">
@@ -153,7 +168,7 @@
             </div>
             <!-- card 2 -->
             <div
-              class="bg-[url('/src/images/millenium_bridge.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px]">
+              class="bg-[url('/src/images/millenium_bridge.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px] absolute">
               <div class="grid gap-4">
                 <!-- header -->
                 <div class="text-white font-[Playfair_Display] text-[28px]">
@@ -169,7 +184,7 @@
             </div>
             <!-- card 3 -->
             <div
-              class="bg-[url('/src/images/rialto_bridge.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px]">
+              class="bg-[url('/src/images/rialto_bridge.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px] absolute">
               <div class="grid gap-4">
                 <!-- header -->
                 <div class="text-white font-[Playfair_Display] text-[28px]">
@@ -185,7 +200,7 @@
             </div>
             <!-- card 4 -->
             <div
-              class="bg-[url('/src/images/tagus_river.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px]">
+              class="bg-[url('/src/images/tagus_river.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px] absolute">
               <div class="grid gap-4">
                 <!-- header -->
                 <div class="text-white font-[Playfair_Display] text-[28px]">
@@ -431,7 +446,7 @@
   </section>
 
   <!-- DESTINATION GALLERY -->
-  <section class="gallery container mx-auto flex flex-col py-35 gap-25">
+  <section class="gallery max-w-[1556px] mx-auto max-[1600px]:max-w-[1450px] max-[1500px]:max-w-[1360px] max-[1400px]:max-w-[1270px] flex flex-col py-35 gap-25">
     <!-- top -->
     <div class="flex justify-between w-1/1">
       <!-- Text Area -->
@@ -455,19 +470,19 @@
     <div class="flex items-center justify-between gap-8">
       <!-- picture 1 -->
       <div class="w-1/4">
-        <img class="w-full h-142 object-cover rounded-[26px] brightness-80" src="src/images/guy_in_gallery.jpg" alt="">
+        <img class="w-full h-142 max-[1440px]:h-117 object-cover rounded-[26px] brightness-80" src="src/images/guy_in_gallery.jpg" alt="">
       </div>
       <!-- picture 2 -->
       <div class="w-1/4 pb-18">
-        <img class="w-full h-142 object-cover rounded-[26px] brightness-80" src="src/images/happy_couple.jpg" alt="">
+        <img class="w-full h-142 max-[1440px]:h-117 object-cover rounded-[26px] brightness-80" src="src/images/happy_couple.jpg" alt="">
       </div>
       <!-- picture 3 -->
       <div class="w-1/4">
-        <img class="w-full h-142 object-cover rounded-[26px] brightness-80" src="src/images/narrow_street.jpg" alt="">
+        <img class="w-full h-142 max-[1440px]:h-117 object-cover rounded-[26px] brightness-80" src="src/images/narrow_street.jpg" alt="">
       </div>
       <!-- picture 4 -->
       <div class="w-1/4">
-        <img class="w-full h-142 object-cover rounded-[26px] brightness-80" src="src/images/photographer.jpg" alt="">
+        <img class="w-full h-142 max-[1440px]:h-117 object-cover rounded-[26px] brightness-80" src="src/images/photographer.jpg" alt="">
       </div>
     </div>
   </section>
