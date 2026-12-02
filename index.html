@@ -58,7 +58,6 @@
 
     <!-- DESTINATIONS SECTION -->
     <section class="relative w-full">
-
       <!-- white bg -->
       <div class="absolute left-0 top-0 w-3/4 h-full bg-white"></div>
       <div class="relative max-w-[1556px] w-full mx-auto px-6">
@@ -75,6 +74,7 @@
                   <span>Dubai</span>
                 </div>
               </li>
+
               <!-- Person -->
               <li class="grid gap-3">
                 <div class="d-header text-[#767E86]">
@@ -110,7 +110,8 @@
           </div>
 
           <!-- Book button -->
-          <a href="#" class="flex items-center justify-center gap-3 w-42 shrink-0 text-4xl text-white bg-[#FF7757] font-normal font-[Playfair_Display] rounded-tr-[20px] rounded-br-[20px]">
+          <a href="#"
+            class="flex items-center justify-center gap-3 w-42 shrink-0 text-4xl text-white bg-[#FF7757] font-normal font-[Playfair_Display] rounded-tr-[20px] rounded-br-[20px]">
             Book<br>Now
             <img src="/src/icons/arrow.svg" alt="">
           </a>
@@ -123,36 +124,35 @@
     </section>
   </div>
 
-
   <!-- POPULAR DESTINATIONS -->
   <section class="w-full overflow-hidden pt-35">
-    <div class="max-w-[1556px] w-full mx-auto px-6">
+    <div class="container w-full mx-auto px-6">
       <!-- по сути можно использовать container, но это не необязательно, и усложняет задачу-->
       <!-- Text Area -->
       <div class="flex justify-between w-1/1">
         <div class="grid gap-4">
           <!-- header -->
           <div class="header text-[64px] text-[#172432] font-[Playfair_Display]">
-            <span>Traveler’s Experiences</span>
+            <span>Popular Destinations</span>
           </div>
           <!-- text -->
           <div class="text-2xl text-[#767E86]">
-            <span>Here some awesome feedback from our travelers</span>
+            <span>Most popular destinations around the world, from historical places to natural wonders.</span>
           </div>
         </div>
         <!-- Slider buttons -->
-        <div class="flex items-end gap-10 justify-end">
+        <div class="flex items-end gap-10 justify-end max-lg:hidden">
           <img class="w-15 h-16" src="/src/icons/black_btn.svg" alt="">
           <img class="w-15 h-16" src="/src/icons/orange_btn.svg" alt="">
         </div>
       </div>
-      <!-- Travelers -->
-      <div class="flex-1 min-w-0 overflow-visible pt-40 pb-40">
-        <div class="flex gap-5 w-max items-center justify-between">
-          <section class="flex gap-8 relative">
-            <!-- card 1 -->
+      <!-- places -->
+      <div class="min-w-0 overflow-visible pt-40 pb-40">
+        <div class="flex gap-5 w-max items-center justify-between max-md:w-auto">
+          <section class="flex gap-8 relative h-[500px] w-375">
+            <!-- card 1  max-md:w-full  -->
             <div
-              class="bg-[url('/src/images/monument_berlin.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px] absolute">
+              class="bg-[url('/src/images/monument_berlin.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px] absolute dSlide max-md:w-full">
               <div class="grid gap-4">
                 <!-- header -->
                 <div class="text-white font-[Playfair_Display] text-[28px]">
@@ -168,7 +168,7 @@
             </div>
             <!-- card 2 -->
             <div
-              class="bg-[url('/src/images/millenium_bridge.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px] absolute">
+              class="bg-[url('/src/images/millenium_bridge.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px] absolute dSlide ml-8 max-md:w-full">
               <div class="grid gap-4">
                 <!-- header -->
                 <div class="text-white font-[Playfair_Display] text-[28px]">
@@ -184,7 +184,7 @@
             </div>
             <!-- card 3 -->
             <div
-              class="bg-[url('/src/images/rialto_bridge.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px] absolute">
+              class="bg-[url('/src/images/rialto_bridge.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px] absolute dSlide ml-16 max-md:w-full">
               <div class="grid gap-4">
                 <!-- header -->
                 <div class="text-white font-[Playfair_Display] text-[28px]">
@@ -200,7 +200,7 @@
             </div>
             <!-- card 4 -->
             <div
-              class="bg-[url('/src/images/tagus_river.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px] absolute">
+              class="bg-[url('/src/images/tagus_river.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px] absolute dSlide  ml-24 max-md:w-full">
               <div class="grid gap-4">
                 <!-- header -->
                 <div class="text-white font-[Playfair_Display] text-[28px]">
@@ -217,6 +217,12 @@
           </section>
         </div>
       </div>
+      <!-- Slider buttons -->
+      <div class="flex items-end gap-10 pt-12 justify-center hidden max-lg:flex">
+        <img class="w-15 h-16" src="/src/icons/black_btn.svg" alt="">
+        <img class="w-15 h-16" src="/src/icons/orange_btn.svg" alt="">
+      </div>
+    </div>
   </section>
 
   <!-- SPECIAL OFFER -->
@@ -242,17 +248,17 @@
   </section>
 
   <!-- OFFER CARDS -->
-  <section class="flex justify-between container mx-auto pb-35">
+  <section class="flex gap-8 max-w-[1556px] mx-auto pb-35 px-8 max-lg:relative">
 
     <!-- Card 1-->
-    <div class="flex flex-col w-[496px] h-[628px] bg-[#FFF8F1] rounded-[26px]">
+    <div class="flex flex-col w-[496px] h-[628px] bg-[#FFF8F1] rounded-[26px] max-lg:absolute oSlide">
       <!-- card bg-->
       <div class="bg-[url('/src/images/lisbon.jpg')] bg-cover bg-center h-45/100 rounded-tl-[26px] rounded-tr-[26px]">
       </div>
       <!-- card cover -->
       <div class="px-6 py-10 grid gap-6">
         <!-- location und rating-->
-        <div class="grid gap-2 text-[28px] font-[Mulish]">
+        <div class="grid gap-2 text-[28px] font-[Mulish] text-[#767E86]">
           <span>Lisbon, Portugal</span>
           <img src="/src/icons/Rating.svg" alt="">
         </div>
@@ -266,22 +272,22 @@
         <div class="flex justify-between items-center">
           <div class="flex items-center gap-2">
             <span class="text-xl text-[#767E86]">From</span>
-            <span class="text-[40px] text-[#FF7757]">€500</span>
+            <span class="text-[40px] text-[#FF7757] max-xl:text-[28px]">€500</span>
           </div>
-          <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white" href="#">DETAILS</a>
+          <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white max-xl:px-6 max-xl:py-4" href="#">DETAILS</a>
         </div>
       </div>
     </div>
 
     <!-- Card 2-->
-    <div class="flex flex-col w-[496px] h-[628px] bg-[#FFF8F1] rounded-[26px]">
+    <div class="flex flex-col w-[496px] h-[628px] bg-[#FFF8F1] rounded-[26px] max-lg:absolute oSlide">
       <!-- card bg-->
       <div class="bg-[url('/src/images/athens.jpg')] bg-cover bg-center h-45/100 rounded-tl-[26px] rounded-tr-[26px]">
       </div>
       <!-- card cover -->
       <div class="px-6 py-10 grid gap-6">
         <!-- location und rating-->
-        <div class="grid gap-2 text-[28px] font-[Mulish]">
+        <div class="grid gap-2 text-[28px] font-[Mulish] text-[#767E86]">
           <span>Athens, Greece</span>
           <img src="/src/icons/Rating.svg" alt="">
         </div>
@@ -295,22 +301,22 @@
         <div class="flex justify-between items-center">
           <div class="flex items-center gap-2">
             <span class="text-xl text-[#767E86]">From</span>
-            <span class="text-[40px] text-[#FF7757]">€800</span>
+            <span class="text-[40px] text-[#FF7757] max-xl:text-[28px]">€800</span>
           </div>
-          <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white" href="#">DETAILS</a>
+          <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white max-xl:px-6 max-xl:py-4" href="#">DETAILS</a>
         </div>
       </div>
     </div>
 
     <!-- Card 3-->
-    <div class="flex flex-col w-[496px] h-[628px] bg-[#FFF8F1] rounded-[26px]">
+    <div class="flex flex-col w-[496px] h-[628px] bg-[#FFF8F1] rounded-[26px] max-lg:absolute oSlide">
       <!-- card bg-->
       <div class="bg-[url('/src/images/rome.jpg')] bg-cover bg-center h-45/100 rounded-tl-[26px] rounded-tr-[26px]">
       </div>
       <!-- card cover -->
       <div class="px-6 py-10 grid gap-6">
         <!-- location und rating-->
-        <div class="grid gap-2 text-[28px] font-[Mulish]">
+        <div class="grid gap-2 text-[28px] font-[Mulish] text-[#767E86]">
           <span>Rome, Italy</span>
           <img src="/src/icons/Rating.svg" alt="">
         </div>
@@ -324,16 +330,16 @@
         <div class="flex justify-between items-center">
           <div class="flex items-center gap-2">
             <span class="text-xl text-[#767E86]">From</span>
-            <span class="text-[40px] text-[#FF7757]">€750</span>
+            <span class="text-[40px] text-[#FF7757] max-xl:text-[28px]">€750</span>
           </div>
-          <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white" href="#">DETAILS</a>
+          <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white max-xl:px-6 max-xl:py-4" href="#">DETAILS</a>
         </div>
       </div>
     </div>
   </section>
 
   <!-- OUR BLOG -->
-  <section class="our-blog container mx-auto flex flex-col py-35 gap-25">
+  <section class="our-blog container mx-auto flex flex-col py-35 gap-25 px-5 max-lg:pt-150">
     <!-- Text Area -->
     <div class="flex justify-between w-1/1">
       <div class="grid gap-4">
@@ -349,19 +355,20 @@
     </div>
 
     <!-- image and text -->
-    <div class="flex items-center gap-8">
+    <div class="flex max-lg:flex-col items-center gap-8">
       <!-- img -->
-      <div class="w-1/2">
-        <img class="rounded-[26px]" src="src/images/italy.jpg" alt="">
+      <div
+        class="w-1/2 bg-[url('/src/images/italy.jpg')] w-190 h-218 max-[1440px]:h-200 max-[1440px]:w-165 max-[1152px]:h-171 max-[1152px]:w-132 bg-cover max-lg:w-full max-lg:h-139 max-[500px]:h-78 rounded-[26px]">
+        <!-- <img class="max-w-190 max-h-218 rounded-[26px]" src="src/images/italy.jpg" alt=""> -->
       </div>
       <!-- right text -->
-      <div class="w-1/2 grid gap-6">
+      <div class="w-1/2 max-lg:w-full grid gap-6">
         <!-- header -->
         <div class="text-[54px] text-[#172432] font-[Playfair_Display]">
           <span>Beautiful Italy <br>Let’s travel</span>
         </div>
         <!-- text -->
-        <div class="text-2xl/13 text-[#172432]">
+        <div class="text-2xl/13 max-xl:text-lg/10 text-[#172432]">
           <span>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born
             and I will give you a complete account of the system and expound the actual teachings of the great explorer
             of the truth, the master- builder of human happiness. No one rejects, dislike, or avoids plasure itself,
@@ -379,9 +386,9 @@
 
   <!-- TRIP PLANNERS -->
   <section class="w-full overflow-hidden py-35">
-    <div class="max-w-[1556px] w-full mx-auto px-6">
+    <div class="container w-full mx-auto px-6">
       <!-- trip content -->
-      <div class="flex items-center gap-10 w-35/100">
+      <div class="flex max-lg:flex-col items-center gap-10 w-35/100 max-lg:w-full">
         <!-- left content -->
         <div class="flex flex-col gap-10">
           <div class="flex flex-col gap-8">
@@ -404,40 +411,95 @@
           </div>
         </div>
         <!-- gallery -->
-        <div class="flex-1 min-w-0 overflow-visible">
-          <div class="flex gap-5 w-max items-center">
+        <div class="flex-1 min-w-0 overflow-visible lg:mx-auto max-lg:w-full">
+          <div class="flex max-lg:flex-col gap-5 w-max max-lg:w-auto items-center">
             <!-- picture 1 -->
-            <div>
-              <img class="w-75 h-100 object-cover rounded-[26px] brightness-80" src="/src/images/colizeum.jpg" alt="">
-            </div>
-            <!-- picture 2 -->
-            <div>
-              <img class="w-75 h-100 object-cover rounded-[26px] brightness-80" src="/src/images/eifel.jpg" alt="">
+            <div class="max-lg:w-full">
+              <img class="w-75 max-lg:w-full h-100 object-cover rounded-[26px] brightness-80"
+                src="/src/images/colizeum.jpg" alt="">
               <!-- tour info -->
-              <div class="py-5 grid gap-3 text-[#172432]">
+              <div class="py-5 grid gap-3 text-[#172432] hidden max-lg:flex flex-col">
                 <!-- guide price -->
-                <div class="flex justify-between text-lg">
+                <div class="flex justify-between text-lg max-lg:text-2xl max-sm:text-lg">
                   <span>Guided Tour</span>
                   <span>€99/Day</span>
                 </div>
                 <!-- city -->
-                <div class="text-[28px] font-semibold font-[Playfair_Display]">
+                <div class="text-[28px] max-lg:text-[32px] max-sm:text-[28px] font-semibold font-[Playfair_Display]">
                   <span>Paris City Tour</span>
                 </div>
                 <!-- rating and info -->
-                <div class="flex justify-between text-lg">
+                <div class="flex justify-between text-lg max-lg:text-2xl max-sm:text-lg">
+                  <img src="src/icons/Rating.svg" alt="">
+                  <span>7 Days tour</span>
+                </div>
+              </div>
+            </div>
+            <!-- picture 2 -->
+            <div class="max-lg:w-full">
+              <img class="w-75 max-lg:w-full h-100 object-cover rounded-[26px] brightness-80"
+                src="/src/images/eifel.jpg" alt="">
+              <!-- tour info -->
+              <div class="py-5 grid gap-3 text-[#172432]">
+                <!-- guide price -->
+                <div class="flex justify-between text-lg max-lg:text-2xl max-sm:text-lg">
+                  <span>Guided Tour</span>
+                  <span>€99/Day</span>
+                </div>
+                <!-- city -->
+                <div class="text-[28px] max-lg:text-[32px] max-sm:text-[28px] font-semibold font-[Playfair_Display]">
+                  <span>Paris City Tour</span>
+                </div>
+                <!-- rating and info -->
+                <div class="flex justify-between text-lg max-lg:text-2xl max-sm:text-lg">
                   <img src="src/icons/Rating.svg" alt="">
                   <span>7 Days tour</span>
                 </div>
               </div>
             </div>
             <!-- picture 3 -->
-            <div>
-              <img class="w-75 h-100 object-cover rounded-[26px] brightness-80" src="/src/images/florian.jpg" alt="">
+            <div class="max-lg:w-full">
+              <img class="w-75 max-lg:w-full h-100 object-cover rounded-[26px] brightness-80"
+                src="/src/images/florian.jpg" alt="">
+              <!-- tour info -->
+              <div class="py-5 grid gap-3 text-[#172432] hidden max-lg:flex flex-col">
+                <!-- guide price -->
+                <div class="flex justify-between text-lg max-lg:text-2xl max-sm:text-lg">
+                  <span>Guided Tour</span>
+                  <span>€99/Day</span>
+                </div>
+                <!-- city -->
+                <div class="text-[28px] max-lg:text-[32px] max-sm:text-[28px] font-semibold font-[Playfair_Display]">
+                  <span>Paris City Tour</span>
+                </div>
+                <!-- rating and info -->
+                <div class="flex justify-between text-lg max-lg:text-2xl max-sm:text-lg">
+                  <img src="src/icons/Rating.svg" alt="">
+                  <span>7 Days tour</span>
+                </div>
+              </div>
             </div>
             <!-- picture 4 -->
-            <div>
-              <img class="w-75 h-100 object-cover rounded-[26px] brightness-80" src="/src/images/statue.jpg" alt="">
+            <div class="max-lg:w-full">
+              <img class="w-75 max-lg:w-full h-100 object-cover rounded-[26px] brightness-80"
+                src="/src/images/statue.jpg" alt="">
+              <!-- tour info -->
+              <div class="py-5 grid gap-3 text-[#172432] hidden max-lg:flex flex-col">
+                <!-- guide price -->
+                <div class="flex justify-between text-lg max-lg:text-2xl max-sm:text-lg">
+                  <span>Guided Tour</span>
+                  <span>€99/Day</span>
+                </div>
+                <!-- city -->
+                <div class="text-[28px] max-lg:text-[32px] max-sm:text-[28px] font-semibold font-[Playfair_Display]">
+                  <span>Paris City Tour</span>
+                </div>
+                <!-- rating and info -->
+                <div class="flex justify-between text-lg max-lg:text-2xl max-sm:text-lg">
+                  <img src="src/icons/Rating.svg" alt="">
+                  <span>7 Days tour</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -446,7 +508,7 @@
   </section>
 
   <!-- DESTINATION GALLERY -->
-  <section class="gallery max-w-[1556px] mx-auto max-[1600px]:max-w-[1450px] max-[1500px]:max-w-[1360px] max-[1400px]:max-w-[1270px] flex flex-col py-35 gap-25">
+  <section class="gallery container mx-auto flex flex-col py-35 px-5 gap-25">
     <!-- top -->
     <div class="flex justify-between w-1/1">
       <!-- Text Area -->
@@ -461,35 +523,45 @@
         </div>
       </div>
       <!-- Slider buttons -->
-      <div class="flex items-end gap-10">
+      <div class="flex items-end gap-10 max-lg:hidden">
         <img class="w-15 h-16" src="/src/icons/black_btn.svg" alt="">
         <img class="w-15 h-16" src="/src/icons/orange_btn.svg" alt="">
       </div>
     </div>
     <!-- gallery -->
-    <div class="flex items-center justify-between gap-8">
+    <div class="flex items-center justify-between gap-8 max-lg:flex-col">
       <!-- picture 1 -->
-      <div class="w-1/4">
-        <img class="w-full h-142 max-[1440px]:h-117 object-cover rounded-[26px] brightness-80" src="src/images/guy_in_gallery.jpg" alt="">
+      <div class="w-1/4 max-lg:w-full">
+        <img class="w-full h-142 max-[1440px]:h-117 max-xl:h-88 object-cover rounded-[26px] brightness-80"
+          src="src/images/guy_in_gallery.jpg" alt="">
       </div>
       <!-- picture 2 -->
-      <div class="w-1/4 pb-18">
-        <img class="w-full h-142 max-[1440px]:h-117 object-cover rounded-[26px] brightness-80" src="src/images/happy_couple.jpg" alt="">
+      <div class="w-1/4 max-lg:w-full pb-18 max-lg:p-px">
+        <img class="w-full h-142 max-[1440px]:h-117 max-xl:h-88 object-cover rounded-[26px] brightness-80"
+          src="src/images/happy_couple.jpg" alt="">
       </div>
       <!-- picture 3 -->
-      <div class="w-1/4">
-        <img class="w-full h-142 max-[1440px]:h-117 object-cover rounded-[26px] brightness-80" src="src/images/narrow_street.jpg" alt="">
+      <div class="w-1/4 max-lg:w-full">
+        <img class="w-full h-142 max-[1440px]:h-117 max-xl:h-88 object-cover rounded-[26px] brightness-80"
+          src="src/images/narrow_street.jpg" alt="">
       </div>
       <!-- picture 4 -->
-      <div class="w-1/4">
-        <img class="w-full h-142 max-[1440px]:h-117 object-cover rounded-[26px] brightness-80" src="src/images/photographer.jpg" alt="">
+      <div class="w-1/4 max-lg:w-full">
+        <img
+          class="w-full h-142 max-[1440px]:h-117 max-xl:h-88 max-[500px]:h-80 object-cover rounded-[26px] brightness-80"
+          src="src/images/photographer.jpg" alt="">
       </div>
+    </div>
+    <!-- Slider buttons -->
+    <div class="hidden items-end gap-10 max-lg:flex justify-center">
+      <img class="w-15 h-16" src="/src/icons/black_btn.svg" alt="">
+      <img class="w-15 h-16" src="/src/icons/orange_btn.svg" alt="">
     </div>
   </section>
 
   <!-- TRAVELERS EXPERIENCE -->
-  <section class="w-full overflow-hidden py-35">
-    <div class="max-w-[1556px] w-full mx-auto px-6">
+  <section class="w-full overflow-hidden py-35 max-[1210px]:mb-25 max-[480px]:!mb-50 max-[472px]:">
+    <div class="max-w-[1556px] w-full mx-auto px-6 max-[472px]:mb-25">
       <!-- по сути можно использовать container, но это не необязательно и усложняет задачу-->
       <!-- Text Area -->
       <div class="flex justify-between w-1/1">
@@ -506,79 +578,88 @@
       </div>
       <!-- Travelers -->
       <div class="flex-1 min-w-0 overflow-visible pt-40 pb-40">
-        <div class="flex gap-5 w-max items-center justify-between">
+        <div class="flex gap-5 w-max items-center justify-between relative">
           <!-- person 1 -->
-          <div class="w-166 relative">
-            <div class="px-10 absolute -top-15">
-              <img class="w-25 h-25 rounded-full" src="/src/images/latin_guy.png" alt="">
-            </div>
-            <!-- text area -->
-            <div class="flex flex-col gap-5 text-[#767E86] bg-[#F5F6F7] px-10 pt-15 pb-10 rounded-xl">
-              <!-- text -->
-              <div class="text-lg">
-                <span>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was
-                  born and I will give you a complete account of the system and expound the actual teachings of the
-                  great explorer of the truth, the master- builder of human happiness.
-                </span>
+          <div>
+            <div class="w-166 relative">
+              <div class="px-10 absolute -top-15">
+                <img class="w-25 h-25 rounded-full" src="/src/images/latin_guy.png" alt="">
               </div>
-              <!-- rating -->
-              <div>
-                <img src="/src/icons/Rating.svg" alt="">
-              </div>
-              <!-- info -->
-              <div class="flex flex-col">
-                <span class="text-2xl">John Doe</span>
-                <span class="text-lg">Accountant</span>
+              <!-- text area -->
+              <div class="flex flex-col gap-5 text-[#767E86] bg-[#F5F6F7] px-10 pt-15 pb-10 rounded-xl">
+                <!-- text -->
+                <div class="text-lg">
+                  <span>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain
+                    was
+                    born and I will give you a complete account of the system and expound the actual teachings of the
+                    great explorer of the truth, the master- builder of human happiness.
+                  </span>
+                </div>
+                <!-- rating -->
+                <div>
+                  <img src="/src/icons/Rating.svg" alt="">
+                </div>
+                <!-- info -->
+                <div class="flex flex-col">
+                  <span class="text-2xl">John Doe</span>
+                  <span class="text-lg">Accountant</span>
+                </div>
               </div>
             </div>
           </div>
           <!-- person 2 -->
-          <div class="w-166 relative">
-            <div class="px-10 absolute -top-15">
-              <img class="w-25 h-25 rounded-full" src="/src/images/kim_chen_un.png" alt="">
-            </div>
-            <!-- text area -->
-            <div class="flex flex-col gap-5 text-[#767E86] bg-[#F5F6F7] px-10 pt-15 pb-10 rounded-xl">
-              <!-- text -->
-              <div class="text-lg">
-                <span>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was
-                  born and I will give you a complete account of the system and expound the actual teachings of the
-                  great explorer of the truth, the master- builder of human happiness.
-                </span>
+          <div>
+            <div class="w-166 relative">
+              <div class="px-10 absolute -top-15">
+                <img class="w-25 h-25 rounded-full" src="/src/images/kim_chen_un.png" alt="">
               </div>
-              <!-- rating -->
-              <div>
-                <img src="/src/icons/Rating.svg" alt="">
-              </div>
-              <!-- info -->
-              <div class="flex flex-col">
-                <span class="text-2xl">John Smith</span>
-                <span class="text-lg">Journalist, HWO News</span>
+              <!-- text area -->
+              <div class="flex flex-col gap-5 text-[#767E86] bg-[#F5F6F7] px-10 pt-15 pb-10 rounded-xl">
+                <!-- text -->
+                <div class="text-lg">
+                  <span>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain
+                    was
+                    born and I will give you a complete account of the system and expound the actual teachings of the
+                    great explorer of the truth, the master- builder of human happiness.
+                  </span>
+                </div>
+                <!-- rating -->
+                <div>
+                  <img src="/src/icons/Rating.svg" alt="">
+                </div>
+                <!-- info -->
+                <div class="flex flex-col">
+                  <span class="text-2xl">John Smith</span>
+                  <span class="text-lg">Journalist, HWO News</span>
+                </div>
               </div>
             </div>
           </div>
           <!-- person 3 -->
-          <div class="w-166 relative">
-            <div class="px-10 absolute -top-15">
-              <img class="w-25 h-25 rounded-full" src="/src/images/nastya.png" alt="">
-            </div>
-            <!-- text area -->
-            <div class="flex flex-col gap-5 text-[#767E86] bg-[#F5F6F7] px-10 pt-15 pb-10 rounded-xl">
-              <!-- text -->
-              <div class="text-lg">
-                <span>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was
-                  born and I will give you a complete account of the system and expound the actual teachings of the
-                  great explorer of the truth, the master- builder of human happiness.
-                </span>
+          <div>
+            <div class="w-166 relative">
+              <div class="px-10 absolute -top-15">
+                <img class="w-25 h-25 rounded-full" src="/src/images/nastya.png" alt="">
               </div>
-              <!-- rating -->
-              <div>
-                <img src="/src/icons/Rating.svg" alt="">
-              </div>
-              <!-- info -->
-              <div class="flex flex-col">
-                <span class="text-2xl">Tamara Bellis</span>
-                <span class="text-lg">Managing Director, JTH</span>
+              <!-- text area -->
+              <div class="flex flex-col gap-5 text-[#767E86] bg-[#F5F6F7] px-10 pt-15 pb-10 rounded-xl">
+                <!-- text -->
+                <div class="text-lg">
+                  <span>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain
+                    was
+                    born and I will give you a complete account of the system and expound the actual teachings of the
+                    great explorer of the truth, the master- builder of human happiness.
+                  </span>
+                </div>
+                <!-- rating -->
+                <div>
+                  <img src="/src/icons/Rating.svg" alt="">
+                </div>
+                <!-- info -->
+                <div class="flex flex-col">
+                  <span class="text-2xl">Tamara Bellis</span>
+                  <span class="text-lg">Managing Director, JTH</span>
+                </div>
               </div>
             </div>
           </div>
@@ -593,30 +674,33 @@
   </section>
 
   <!-- FOOTER SECTION -->
-  <section class="bg-[#172432] pt-60 pb-35 relative flex justify-center">
+  <section class="bg-[#172432] pt-60 pb-35 relative flex justify-center max-md:mt-88">
     <!-- our newstletter -->
     <div
-      class="flex justify-center py-15 px-20 absolute -top-25 bg-white rounded-[26px] gap-25 shadow-[0px_0px_4px_0px_#0000004D]">
+      class="flex max-[1210px]:flex-col max-[1210px]:w-[95%] justify-center py-15 px-20 max-[1210px]:px-10 mx-5 absolute -top-25 bg-white rounded-[26px] gap-25 max-[1210px]:gap-15 shadow-[0px_0px_4px_0px_#0000004D] max-md:pb-15 max-[1210px]:top-[-30%] max-sm:pb-35 max-md:top-[-61%] max-sm:top-[-74%] max-[480px]:!top-[-74%] max-[472px]:!top-[-87%] max-sm:pt-6">
       <!-- header -->
       <div>
-        <span class="text-[64px] text-[#767E86] font-[Playfair_Display]">Our Newsletter</span>
+        <span class="text-[64px] max-[1290px]:text-[54px] text-[#767E86] font-[Playfair_Display]">Our Newsletter</span>
       </div>
       <!-- right email form -->
-      <div class="flex items-end gap-8 h-28">
+      <div class="flex items-end gap-8 h-28 justify-between max-sm:items-stretch max-sm:flex-col gap-4">
         <!-- form -->
-        <form class="flex flex-col justify-between h-full">
+        <form class="flex flex-col justify-between h-full max-[1210px]:w-8/10 max-sm:w-full gap-4">
           <label class="text-[#767E86] text-xl">Email</label>
-          <input class="w-93 bg-[#FFE8D4] px-6 pl-10 h-18 rounded-xl text-[#FF7757]" type="email"
-            placeholder="Enter your email">
+          <input
+            class="w-93 bg-[#FFE8D4] px-6 pl-10 h-18 rounded-xl text-[#FF7757] max-[1210px]:w-full max-sm:px-12 text-center"
+            type="email" placeholder="Enter your email">
         </form>
         <!-- button -->
-        <div class="mb-5">
-          <a class="bg-[#FF7757] py-6 px-9 text-xl text-white rounded-xl" href="#">Subscribe</a>
+        <div class="mb-5 max-sm:w-full">
+          <a class=" bg-[#FF7757] py-6 px-9 text-xl text-white max-sm:w-full rounded-xl max-sm:px-19 text-center max-sm:block"
+            href="#">Subscribe</a>
         </div>
       </div>
     </div>
-    <!-- footer content -->
-    <div class="container mx-auto flex justify-between text-white">
+    <!-- Footer content -->
+    <div
+      class="container mx-auto flex justify-between text-white px-3 max-lg:flex-col max-lg:gap-15 max-lg:items-start">
       <!-- logo -->
       <div class="flex flex-col gap-4">
         <img src="/src/icons/main_logo.svg" alt="">

@@ -1,5 +1,50 @@
 import './style.css'
 
+// ============================ POPULAR DESTINATIONS ============================
+
+const dSlides = document.querySelectorAll('.dSlide');
+
+dSlides.forEach(function (slide, index) {
+    slide.style.transform = `translateX(${index * 100}%)`
+});
+
+
+
+
+
+// ============================ SPECIAL OFFER ============================
+
+const oSlides = document.querySelectorAll('.oSlide');
+
+oSlides.forEach(function (slide, index) {
+    slide.style.transform = `translateX(${index * 100}%)`
+});
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// ============================ FUCKING VITE CODE ============================
+
 // document.querySelector('#app').innerHTML = `
 //   <h1 class="text-4xl font-bold text-blue-500">
 //     Hello Tailwind 4!
