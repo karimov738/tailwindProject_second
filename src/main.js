@@ -15,18 +15,67 @@ dSlides.forEach(function (slide, index) {
 // ============================ SPECIAL OFFER ============================
 
 const oSlides = document.querySelectorAll('.oSlide');
+const prev = document.querySelector('.prev')
+const next = document.querySelector('.next')
 
 oSlides.forEach(function (slide, index) {
     slide.style.transform = `translateX(${index * 100}%)`
 });
 
+let counter = 0
+
+next.addEventListener('click', function () {
+    counter++
+    carousel()
+})
+
+prev.addEventListener('click', function () {
+    counter--
+    carousel()
+})
+
+function carousel() {
+    oSlides.forEach(function (slide) {
+        slide.style.transform = `translateX(-${counter * 100}%)`
+    })
+}
+
+function reportWindowSize() {
+    if (window.innerWidth < 1024) {
+        oSlides.forEach(function (slide, index) {
+            slide.style.transform = `translateX(${index * 100}%)`
+        });
+    } else {
+        oSlides.forEach(function (slide) {
+            slide.style.transform = `translateX(0)`
+        });
+    }
+}
+
+reportWindowSize();
+
+window.onresize = reportWindowSize
 
 
+// ============================ SPECIAL OFFER ============================
 
+const tSlides = document.querySelectorAll('.tSlide')
 
+function reportWindowSizet() {
+    if (window.innerWidth < 768) {
+        tSlides.forEach(function (slide, index) {
+            slide.style.transform = `translateX(${index * 100}%)`
+        });
+    } else {
+        tSlides.forEach(function (slide) {
+            slide.style.transform = `translateX(0)`
+        });
+    }
+}
 
+reportWindowSizet();
 
-
+window.onresize = reportWindowSizet
 
 
 
