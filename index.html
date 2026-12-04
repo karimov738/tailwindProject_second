@@ -11,13 +11,11 @@
 <body class="font-[Rubik] overflow-x-hidden">
   <!-- HEADER SECTION -->
   <div
-    class="header-bg bg-[url('/src/images/header-bg.jpg')] flex flex-col h-[1194px] bg-black/50 bg-blend-darken bg-cover bg-bottom">
-    <!-- Общий контейнер сайта -->
-    <div class="max-w-[1556px] w-full mx-auto px-6">
-
+    class="header-bg bg-[url('/src/images/header-bg.jpg')] flex flex-col justify-between pb-70 max-[1152px]:pb-18 h-[1194px] max-[1152px]:h-220 max-sm:h-302 bg-black/50 bg-blend-darken bg-cover bg-bottom">
+    <div class="max-w-[1556px] w-full mx-auto flex flex-col px-6 gap-35 max-[1152px]:gap-18">
       <!-- NAVBAR -->
       <nav class="navbar">
-        <div class="navbar-content flex justify-between container mx-auto py-8">
+        <div class="navbar-content flex justify-between mx-auto py-8">
           <!-- logo -->
           <div class="flex items-center">
             <img src="/src/icons/main_logo.svg" alt="">
@@ -45,8 +43,9 @@
 
       <!-- SHOWCASE-->
       <div class="showcase flex items-center">
-        <section class="showcase-text-area container mx-auto">
-          <div class="showcase-header text-[84px] w-1/2 text-white font-[Playfair_Display]">
+        <section class="showcase-text-area mx-auto">
+          <div
+            class="showcase-header text-[84px] max-[1180px]:text-[64px] max-md:text-[54px] max-sm:text-[40px] w-[80%] max-[910px]:w-full text-white font-[Playfair_Display]">
             <span>Start your unforgettable journey with us.</span>
           </div>
           <div class="showcase-text text-white text-2xl pt-4">
@@ -57,20 +56,20 @@
     </div>
 
     <!-- DESTINATIONS SECTION -->
-    <section class="relative w-full">
+    <section class="relative w-full pl-6">
       <!-- white bg -->
-      <div class="absolute left-0 top-0 w-3/4 h-full bg-white"></div>
-      <div class="relative max-w-[1556px] w-full mx-auto px-6">
+      <div class="absolute left-0 top-0 w-3/4 h-full bg-white max-sm:hidden"></div>
+      <div class="relative max-w-[1556px] w-full mx-auto pr-25">
         <div class="flex items-stretch">
           <!-- Destination content -->
-          <div class="dest-content flex-1 min-w-0 flex py-18 pr-25">
-            <ul class="grid grid-cols-4 grid-rows-1 gap-11">
+          <div class="dest-content flex-1 min-w-0 flex justify-between bg-white rounded-tr-[20px] rounded-br-[20px]">
+            <ul class="grid grid-cols-4 grid-rows-1 gap-10 py-18 max-[1140px]:grid-cols-2 max-[1140px]:w-[70%] max-md:w-[65%] max-sm:grid-cols-1">
               <!-- Destination -->
               <li class="grid gap-3">
                 <div class="d-header text-[#767E86]">
                   <span>DESTINATION</span>
                 </div>
-                <div class="d-value text-[#172432] border-b pb-2 text-xl">
+                <div class="d-value text-[#172432] border-b pb-2 text-lg max-[1310px]:text-base font-[Playfair_Display]">
                   <span>Dubai</span>
                 </div>
               </li>
@@ -80,7 +79,7 @@
                 <div class="d-header text-[#767E86]">
                   <span>PERSON</span>
                 </div>
-                <div class="d-value text-[#172432] border-b pb-2 text-xl">
+                <div class="d-value text-[#172432] border-b pb-2 text-lg max-[1310px]:text-base font-[Playfair_Display]">
                   <span>2</span>
                 </div>
               </li>
@@ -90,7 +89,7 @@
                 <div class="d-header text-[#767E86]">
                   <span>CHECK IN</span>
                 </div>
-                <div class="d-value flex justify-between text-[#172432] border-b pb-2 text-xl">
+                <div class="d-value flex justify-between text-[#172432] border-b pb-2 text-lg max-[1310px]:text-base font-[Playfair_Display]">
                   <span>Sun, 17th Sep 2020</span>
                   <img src="/src/icons/vector.svg" alt="">
                 </div>
@@ -101,38 +100,39 @@
                 <div class="d-header text-[#767E86]">
                   <span>CHECK OUT</span>
                 </div>
-                <div class="d-value flex justify-between text-[#172432] border-b pb-2 text-xl">
+                <div class="d-value flex justify-between text-[#172432] border-b pb-2 text-lg max-[1310px]:text-base font-[Playfair_Display]">
                   <span>Tue, 17th Oct 2020</span>
                   <img src="/src/icons/vector.svg" alt="">
                 </div>
               </li>
             </ul>
+            <!-- Book button -->
+            <a href="#"
+              class="flex items-center justify-center gap-3 w-42 shrink-0 text-4xl text-white bg-[#FF7757] font-normal font-[Playfair_Display] rounded-tr-[20px] rounded-br-[20px]">
+              Book<br>Now
+              <img src="/src/icons/arrow.svg" alt="">
+            </a>
           </div>
 
           <!-- Book button -->
-          <a href="#"
-            class="flex items-center justify-center gap-3 w-42 shrink-0 text-4xl text-white bg-[#FF7757] font-normal font-[Playfair_Display] rounded-tr-[20px] rounded-br-[20px]">
-            Book<br>Now
-            <img src="/src/icons/arrow.svg" alt="">
-          </a>
         </div>
       </div>
     </section>
     <!-- Slider buttons -->
-    <section class="showcase-slider absolute right-20 translate-y-1/2">
+    <section class="showcase-slider absolute right-10 top-[35%] max-[1152px]:top-[22%] max-sm:hidden">
       <img src="/src/icons/Slider.svg" alt="">
     </section>
   </div>
 
   <!-- POPULAR DESTINATIONS -->
   <section class="w-full overflow-hidden pt-35">
-    <div class="container w-full mx-auto px-6">
+    <div class="max-w-[1556px] w-full mx-auto px-6">
       <!-- по сути можно использовать container, но это не необязательно, и усложняет задачу-->
       <!-- Text Area -->
       <div class="flex justify-between w-1/1">
         <div class="grid gap-4">
           <!-- header -->
-          <div class="header text-[64px] text-[#172432] font-[Playfair_Display]">
+          <div class="header text-[64px] max-md:text-[54px] max-sm:text-[40px] text-[#172432] font-[Playfair_Display]">
             <span>Popular Destinations</span>
           </div>
           <!-- text -->
@@ -236,7 +236,8 @@
       <!-- Text Area -->
       <div class="grid gap-4">
         <!-- header -->
-        <div class="header-right flex justify-end text-[64px] text-[#172432] font-[Playfair_Display]">
+        <div
+          class="header-right flex justify-end text-[64px] max-md:text-[54px] max-sm:text-[40px] text-[#172432] font-[Playfair_Display]">
           <span>Special Offer</span>
         </div>
         <!-- text -->
@@ -350,14 +351,13 @@
   </section>
 
 
-
   <!-- OUR BLOG -->
   <section class="our-blog container mx-auto flex flex-col py-35 gap-25 px-5 max-lg:pt-150 max-lg:mt-50">
     <!-- Text Area -->
     <div class="flex justify-between w-1/1">
       <div class="grid gap-4">
         <!-- header -->
-        <div class="header text-[64px] text-[#172432] font-[Playfair_Display]">
+        <div class="header text-[64px] max-md:text-[54px] max-sm:text-[40px] text-[#172432] font-[Playfair_Display]">
           <span>Our Blog</span>
         </div>
         <!-- text -->
@@ -405,7 +405,8 @@
         <!-- left content -->
         <div class="flex flex-col gap-10">
           <div class="flex flex-col gap-8">
-            <div class="header text-[64px] text-[#172432] font-[Playfair_Display]">
+            <div
+              class="header text-[64px] max-md:text-[54px] max-sm:text-[40px] text-[#172432] font-[Playfair_Display]">
               <span>Trip Planners</span>
             </div>
             <div class="text-lg text-[#767E86]">
@@ -527,7 +528,7 @@
       <!-- Text Area -->
       <div class="grid gap-4">
         <!-- header -->
-        <div class="header text-[64px] text-[#172432] font-[Playfair_Display]">
+        <div class="header text-[64px] max-md:text-[54px] max-sm:text-[40px] text-[#172432] font-[Playfair_Display]">
           <span>Destination Gallery</span>
         </div>
         <!-- text -->
@@ -580,7 +581,7 @@
       <div class="flex justify-between w-1/1">
         <div class="grid gap-4">
           <!-- header -->
-          <div class="header text-[64px] text-[#172432] font-[Playfair_Display]">
+          <div class="header text-[64px] max-md:text-[54px] max-sm:text-5xl text-[#172432] font-[Playfair_Display]">
             <span>Traveler’s Experiences</span>
           </div>
           <!-- text -->
@@ -687,7 +688,7 @@
   </section>
 
   <!-- FOOTER SECTION -->
-  <section class="bg-[#172432] pt-60 pb-35 relative flex justify-center max-md:mt-88">    
+  <section class="bg-[#172432] pt-60 pb-35 relative flex justify-center max-md:mt-88">
     <!-- Footer content -->
     <div
       class="container mx-auto flex justify-between text-white px-3 max-lg:flex-col max-lg:gap-15 max-lg:items-start">

@@ -8,10 +8,6 @@ dSlides.forEach(function (slide, index) {
     slide.style.transform = `translateX(${index * 100}%)`
 });
 
-
-
-
-
 // ============================ SPECIAL OFFER ============================
 
 const oSlides = document.querySelectorAll('.oSlide');
@@ -36,46 +32,41 @@ prev.addEventListener('click', function () {
 
 function carousel() {
     oSlides.forEach(function (slide) {
-        slide.style.transform = `translateX(-${counter * 100}%)`
+        slide.style.transform = `translateX(${counter * 100}%)`
     })
 }
 
-function reportWindowSize() {
-    if (window.innerWidth < 1024) {
-        oSlides.forEach(function (slide, index) {
-            slide.style.transform = `translateX(${index * 100}%)`
-        });
-    } else {
-        oSlides.forEach(function (slide) {
-            slide.style.transform = `translateX(0)`
-        });
-    }
-}
-
-reportWindowSize();
-
-window.onresize = reportWindowSize
+reportWindowSize(oSlides, 1024);
+// window.onresize = () => reportWindowSize(oSlides, 1024);
 
 
-// ============================ SPECIAL OFFER ============================
+// ============================ TRAVELERS EXPERIENCE ============================
 
 const tSlides = document.querySelectorAll('.tSlide')
 
-function reportWindowSizet() {
-    if (window.innerWidth < 768) {
-        tSlides.forEach(function (slide, index) {
+reportWindowSize(tSlides, 768);
+// window.onresize = () => reportWindowSize(tSlides, 762)
+
+
+// ============================ GLOBAL FUNCTIONS ============================
+
+function reportWindowSize(slides, width) {
+    if (window.innerWidth < width) {
+        slides.forEach(function (slide, index) {
             slide.style.transform = `translateX(${index * 100}%)`
         });
     } else {
-        tSlides.forEach(function (slide) {
+        slides.forEach(function (slide) {
             slide.style.transform = `translateX(0)`
         });
     }
 }
 
-reportWindowSizet();
+window.onresize = function() {
+    reportWindowSize(oSlides, 1024)
+    reportWindowSize(tSlides, 768)
+};
 
-window.onresize = reportWindowSizet
 
 
 
