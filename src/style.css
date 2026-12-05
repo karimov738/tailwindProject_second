@@ -73,6 +73,9 @@
   width: 270px;
 }
 
+.active {
+  display: flex;
+}
 
 
 

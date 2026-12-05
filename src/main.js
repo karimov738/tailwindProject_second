@@ -1,12 +1,29 @@
 import './style.css'
 
+// ============================ NAVBAR CONTENT ============================
+const burgerContent = document.querySelector('.hamburger-content')
+const hamburger = document.querySelector('.hamburger')
+
+hamburger.addEventListener('click', function () {
+    burgerContent.classList.toggle('active')
+})
+
+function getOutHamburger() {
+    if(window.innerWidth > 1024){
+        burgerContent.classList.remove('active')
+    }
+}
+
+
 // ============================ POPULAR DESTINATIONS ============================
 
 const dSlides = document.querySelectorAll('.dSlide');
+const dPrev = document.querySelector('.dprev')
+const dNext = document.querySelector('.dnext')
 
-dSlides.forEach(function (slide, index) {
-    slide.style.transform = `translateX(${index * 100}%)`
-});
+positionLeft(dSlides)
+
+carouselClick(dNext, dPrev, dSlides)
 
 // ============================ SPECIAL OFFER ============================
 
@@ -14,62 +31,97 @@ const oSlides = document.querySelectorAll('.oSlide');
 const prev = document.querySelector('.prev')
 const next = document.querySelector('.next')
 
-oSlides.forEach(function (slide, index) {
-    slide.style.transform = `translateX(${index * 100}%)`
-});
-
-let counter = 0
-
-next.addEventListener('click', function () {
-    counter++
-    carousel()
-})
-
-prev.addEventListener('click', function () {
-    counter--
-    carousel()
-})
-
-function carousel() {
-    oSlides.forEach(function (slide) {
-        slide.style.transform = `translateX(${counter * 100}%)`
-    })
-}
+// oSlides.forEach(function (slide, index) {
+//     slide.style.left = `${index * 100}%`;
+// });
 
 reportWindowSize(oSlides, 1024);
+
+carouselClick(next, prev, oSlides)
 // window.onresize = () => reportWindowSize(oSlides, 1024);
 
 
 // ============================ TRAVELERS EXPERIENCE ============================
 
 const tSlides = document.querySelectorAll('.tSlide')
+const tNext = document.querySelector('.tnext')
+const tPrev = document.querySelector('.tprev')
 
-reportWindowSize(tSlides, 768);
-// window.onresize = () => reportWindowSize(tSlides, 762)
+// tSlides.forEach(function (slide, index) {
+//     slide.style.left = `${index * 100}%`
+// })
 
+positionLeft(tSlides)
+
+carouselClick(tNext, tPrev, tSlides)
 
 // ============================ GLOBAL FUNCTIONS ============================
 
-function reportWindowSize(slides, width) {
+// position functions
+
+function positionLeft(slides) {
+    slides.forEach(function (slide, index) {
+        slide.style.left = `${index * 100}%`
+    })
+}
+
+function reportWindowSize(slides, width) {      // а это для карточек у которых счастливая и любящая семья
     if (window.innerWidth < width) {
         slides.forEach(function (slide, index) {
-            slide.style.transform = `translateX(${index * 100}%)`
+            slide.style.left = `${index * 100}%`
         });
     } else {
         slides.forEach(function (slide) {
-            slide.style.transform = `translateX(0)`
+            slide.style.left = '0px'
         });
     }
 }
 
-window.onresize = function() {
+function windowSize(slides, width) {    // это для тех ебучих карточек которые прорывают стену сайта
+    if (window.innerWidth > width) {
+        slides.forEach(function (slide, index) {
+            slide.style.transform = `translateX(${index * 0}%)`
+            // console.log("hi")
+        })
+    } else {
+        // console.log("bye")
+    }
+}
+
+window.onresize = function () {
+    // reportWindowSize(dSlides, 1024)
     reportWindowSize(oSlides, 1024)
-    reportWindowSize(tSlides, 768)
+
+    windowSize(dSlides, 1024)
+    windowSize(tSlides, 768)
+
+    getOutHamburger()
 };
 
+// slider functions
 
+let counter = 0
 
+function carousel(slides) {
+    if (counter == slides.length) {
+        counter = 0
+    }
+    slides.forEach(function (slide) {
+        slide.style.transform = `translateX(-${counter * 100}%)`;
+    });
+}
 
+function carouselClick(next, prev, slides) {
+    next.addEventListener('click', function () {
+        counter++
+        carousel(slides)
+    })
+
+    prev.addEventListener('click', function () {
+        counter--
+        carousel(slides)
+    })
+}
 
 
 
