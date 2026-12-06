@@ -3,17 +3,31 @@ import '/src/style.css'
 // ============================ NAVBAR CONTENT ============================
 const burgerContent = document.querySelector('.hamburger-content')
 const hamburger = document.querySelector('.hamburger')
+const navbar = document.querySelector('.navbar')
 
 hamburger.addEventListener('click', function () {
     burgerContent.classList.toggle('active')
 })
 
 function getOutHamburger() {
-    if(window.innerWidth > 1024){
+    if (window.innerWidth > 1024) {
         burgerContent.classList.remove('active')
     }
 }
 
+window.addEventListener('scroll', function () {
+    if (window.scrollY > 0) {
+        navbar.style.backgroundColor = 'rgb(23 36 50 / 90%)'
+        navbar.style.Filter = 'blur(10px)'
+        burgerContent.style.backgroundColor = 'rgb(23 36 50 / 90%)'
+        burgerContent.style.backdropFilter = 'none'
+    } else {
+        navbar.style.backgroundColor = 'transparent'
+        navbar.style.backdropFilter = 'none'
+        burgerContent.style.backdropFilter = 'blur(20px)'
+        
+    }
+})
 
 // ============================ POPULAR DESTINATIONS ============================
 
@@ -122,7 +136,6 @@ function carouselClick(next, prev, slides) {
         carousel(slides)
     })
 }
-
 
 
 

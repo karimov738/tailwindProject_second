@@ -11,11 +11,11 @@
 <body class="font-[Rubik] overflow-x-hidden">
   <!-- HEADER SECTION -->
   <div
-    class="header-bg bg-[url('/src/images/header-bg.jpg')] flex flex-col justify-between pb-70 max-[1152px]:pb-18 h-[1194px] max-[1152px]:h-220 max-sm:h-[100vh] bg-black/50 bg-blend-darken bg-cover bg-bottom">
-    <div class="max-w-[1556px] w-full mx-auto flex flex-col px-6 gap-35 max-[1152px]:gap-18">
+    class="header-bg bg-[url('/src/images/header-bg.jpg')] flex flex-col justify-between pb-70 max-[1152px]:pb-18 h-[1194px] max-[1152px]:h-220 max-sm:h-[1210px] bg-black/50 bg-blend-darken bg-cover bg-bottom">
+    <div class="w-full flex flex-col gap-35 max-[1152px]:gap-18">
       <!-- NAVBAR -->
-      <nav class="navbar">
-        <div class="navbar-content flex justify-between mx-auto py-8 relative">
+      <nav class="navbar px-6 fixed w-full z-[9999]">
+        <div class="navbar-content max-w-[1556px] mx-auto flex justify-between py-8 relative">
           <!-- logo -->
           <div class="flex items-center">
             <img class="max-sm:w-35" src="/src/icons/main_logo.svg" alt="">
@@ -23,56 +23,67 @@
           <!-- links -->
           <div class="nav-links flex items-center max-lg:hidden">
             <ul class="flex gap-8">
-              <a class="text-white text-xl font-medium border-b-3 border-[#FF7757] hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10" 
-              href="#">Home</a>
-              <a class="text-white text-xl hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10" href="#">Explore</a>
-              <a class="text-white text-xl hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10" href="#">Travel</a>
-              <a class="text-white text-xl hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10" href="#">Blog</a>
-              <a class="text-white text-xl hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10" href="#">Pricing</a>
+              <a class="text-white text-xl font-medium border-b-3 border-[#FF7757] hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:-translate-y-2 py-2 px-1"
+                href="#">Home</a>
+              <a class="text-white text-xl hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:-translate-y-2 py-2 px-1"
+                href="#">Explore</a>
+              <a class="text-white text-xl hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:-translate-y-2 py-2 px-1"
+                href="#">Travel</a>
+              <a class="text-white text-xl hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:-translate-y-2 py-2 px-1"
+                href="#">Blog</a>
+              <a class="text-white text-xl hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:-translate-y-2 py-2 px-1"
+                href="#">Pricing</a>
             </ul>
           </div>
           <!-- buttons -->
           <div class="nav-buttons flex items-center gap-9 max-lg:hidden">
-            <a class="text-white text-xl hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10" href="#">Login</a>
-            <a class="btn-main text-white bg-[#FF7757] text-white text-xl font-normal px-8 py-5 rounded-xl"
+            <a class="text-white text-xl hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:-translate-y-2 py-2 px-1"
+              href="#">Login</a>
+            <a class="btn-main text-white bg-[#FF7757] text-white text-xl font-normal px-8 py-5 rounded-xl hover:tracking-[4px] transition-all duration-300 ease-in-out hover:bg-white hover:text-[#FF7757]"
               href="#">Sign
               up</a>
           </div>
 
           <!-- hamburger content -->
           <div
-            class="hamburger-content max-lg:show hidden flex-col justify-between absolute w-full top-[70%] p-5 z-1488 gap-10 backdrop-blur-[20px]">
+            class="hamburger-content max-lg:show hidden flex-col justify-between absolute w-[300%] top-[70%] p-5 z-1488 gap-10 -ml-7 mt-[34px]">
             <!-- links -->
             <div class="nav-links flex items-center w-full">
               <ul class="flex flex-col w-full">
-                <a class="text-white text-xl font-medium w-full hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 py-5" href="#">Home</a>
-                <a class="text-white text-xl w-full py-5 hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10" href="#">Explore</a>
-                <a class="text-white text-xl w-full py-5 hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10" href="#">Travel</a>
-                <a class="text-white text-xl w-full py-5 hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10" href="#">Blog</a>
-                <a class="text-white text-xl w-full py-5 hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10" href="#">Pricing</a>
+                <a class="text-white text-xl font-medium w-full hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 py-5 transition-all duration-200 hover:text-[#a3a2a2]"
+                  href="#">Home</a>
+                <a class="text-white text-xl w-full py-5 hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:text-[#a3a2a2]"
+                  href="#">Explore</a>
+                <a class="text-white text-xl w-full py-5 hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:text-[#a3a2a2]"
+                  href="#">Travel</a>
+                <a class="text-white text-xl w-full py-5 hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:text-[#a3a2a2]"
+                  href="#">Blog</a>
+                <a class="text-white text-xl w-full py-5 hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:text-[#a3a2a2]"
+                  href="#">Pricing</a>
               </ul>
             </div>
             <!-- buttons -->
             <div class="nav-buttons flex items-start gap-4 w-full flex-col">
-              <a class="text-gray-500 text-xl text-gray w-full py-5 hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10" href="#">Login</a>
-              <a class="btn-main text-white bg-[#FF7757] text-white text-xl font-normal px-8 py-5 rounded-xl"
+              <a class="text-white text-xl text-gray w-full py-5 hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:text-[#a3a2a2]"
+                href="#">Login</a>
+              <a class="btn-main text-white bg-[#FF7757] text-white text-xl font-normal px-8 py-5 rounded-xl hover:tracking-[4px] transition-all duration-300 ease-in-out hover:bg-white hover:text-[#FF7757] hover:border-[#FF7757] hover:border-2"
                 href="#">Sign
                 up</a>
             </div>
           </div>
 
-          <img class="hamburger hidden max-lg:flex cursor-pointer" src="/src/icons/hamburger.svg" alt="">
+          <img class="hamburger hidden max-lg:flex cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/hamburger.svg" alt="">
         </div>
       </nav>
 
       <!-- SHOWCASE-->
-      <div class="showcase flex items-center">
+      <div class="showcase flex items-center max-w-[1556px] mx-auto px-6 pt-50">
         <section class="showcase-text-area mx-auto">
           <div
             class="showcase-header text-[84px] max-[1180px]:text-[64px] max-md:text-[54px] max-sm:text-[40px] w-[80%] max-[910px]:w-full text-white font-[Playfair_Display]">
             <span>Start your unforgettable journey with us.</span>
           </div>
-          <div class="showcase-text text-white text-2xl pt-4">
+          <div class="showcase-text text-white text-2xl max-lg:text-xl max-sm:text-lg pt-4">
             <span>The best travel for your jouney begins now</span>
           </div>
         </section>
@@ -137,9 +148,10 @@
               </li>
             </ul>
             <!-- Book button -->
+
             <a href="#"
-              class="flex items-center justify-center gap-3 w-42 shrink-0 text-4xl text-white bg-[#FF7757] font-normal font-[Playfair_Display] rounded-tr-[20px] rounded-br-[20px] max-sm:w-full max-sm:rounded-bl-[20px] max-sm:rounded-tr-[0px max-sm:py-10">
-              Book<br>Now
+              class="items-center flex gap-3 w-42 px-5 shrink-0 text-4xl text-white bg-[#FF7757] font-normal font-[Playfair_Display] rounded-tr-[20px] rounded-br-[20px] max-sm:w-full max-sm:rounded-bl-[20px] max-sm:rounded-tr-[0px] max-sm:py-10 max-sm:justify-between hover:bg-[#de694d] transition-all duration-300">
+              Book Now
               <img src="/src/icons/arrow.svg" alt="">
             </a>
           </div>
@@ -172,8 +184,8 @@
         </div>
         <!-- Slider buttons -->
         <div class="flex items-end gap-10 justify-end max-lg:hidden">
-          <img class="w-15 h-16" src="/src/icons/black_btn.svg" alt="">
-          <img class="w-15 h-16" src="/src/icons/orange_btn.svg" alt="">
+          <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/black_btn.svg" alt="">
+          <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/orange_btn.svg" alt="">
         </div>
       </div>
       <!-- places -->
@@ -249,8 +261,8 @@
       </div>
       <!-- Slider buttons -->
       <div class="flex items-end gap-10 pt-12 justify-center hidden max-lg:flex">
-        <img class="w-15 h-16 cursor-pointer dprev" src="/src/icons/black_btn.svg" alt="">
-        <img class="w-15 h-16 cursor-pointer dnext" src="/src/icons/orange_btn.svg" alt="">
+        <img class="w-15 h-16 cursor-pointer dprev hover:scale-[1.2] transition-all duration-300" src="/src/icons/black_btn.svg" alt="">
+        <img class="w-15 h-16 cursor-pointer dnext hover:scale-[1.2] transition-all duration-300" src="/src/icons/orange_btn.svg" alt="">
       </div>
     </div>
   </section>
@@ -260,8 +272,8 @@
     <div class="flex justify-between w-full max-lg:justify-end">
       <!-- Slider buttons -->
       <div class="flex items-end gap-10 max-lg:hidden">
-        <img class="w-15 h-16" src="/src/icons/black_btn.svg" alt="">
-        <img class="w-15 h-16" src="/src/icons/orange_btn.svg" alt="">
+        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/black_btn.svg" alt="">
+        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/orange_btn.svg" alt="">
       </div>
       <!-- Text Area -->
       <div class="grid gap-4">
@@ -308,7 +320,7 @@
               <span class="text-xl text-[#767E86]">From</span>
               <span class="text-[40px] text-[#FF7757] max-xl:text-[28px]">€500</span>
             </div>
-            <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white max-xl:px-6 max-xl:py-4" href="#">DETAILS</a>
+            <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white max-xl:px-6 max-xl:py-4 transition-all duration-300 ease-in-out hover:bg-white hover:text-[#FF7757] hover:border-[#FF7757] border-2 max-lg:hover:tracking-[4px]" href="#">DETAILS</a>
           </div>
         </div>
       </div>
@@ -339,7 +351,7 @@
               <span class="text-xl text-[#767E86]">From</span>
               <span class="text-[40px] text-[#FF7757] max-xl:text-[28px]">€800</span>
             </div>
-            <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white max-xl:px-6 max-xl:py-4" href="#">DETAILS</a>
+            <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white max-xl:px-6 max-xl:py-4 transition-all duration-300 ease-in-out hover:bg-white hover:text-[#FF7757] hover:border-[#FF7757] border-2 max-lg:hover:tracking-[4px]" href="#">DETAILS</a>
           </div>
         </div>
       </div>
@@ -370,7 +382,7 @@
               <span class="text-xl text-[#767E86]">From</span>
               <span class="text-[40px] text-[#FF7757] max-xl:text-[28px]">€750</span>
             </div>
-            <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white max-xl:px-6 max-xl:py-4" href="#">DETAILS</a>
+            <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white max-xl:px-6 max-xl:py-4 transition-all duration-300 ease-in-out hover:bg-white hover:text-[#FF7757] hover:border-[#FF7757] border-2 max-lg:hover:tracking-[4px]" href="#">DETAILS</a>
           </div>
         </div>
       </div>
@@ -378,8 +390,8 @@
 
     <!-- Slider buttons -->
     <div class="hidden items-end gap-10 max-lg:flex absolute -bottom-150">
-      <img class="w-15 h-16 prev cursor-pointer" src="/src/icons/black_btn.svg" alt="">
-      <img class="w-15 h-16 next cursor-pointer" src="/src/icons/orange_btn.svg" alt="">
+      <img class="w-15 h-16 prev cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/black_btn.svg" alt="">
+      <img class="w-15 h-16 next cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/orange_btn.svg" alt="">
     </div>
   </section>
 
@@ -571,8 +583,8 @@
       </div>
       <!-- Slider buttons -->
       <div class="flex items-end gap-10 max-lg:hidden">
-        <img class="w-15 h-16" src="/src/icons/black_btn.svg" alt="">
-        <img class="w-15 h-16" src="/src/icons/orange_btn.svg" alt="">
+        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/black_btn.svg" alt="">
+        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/orange_btn.svg" alt="">
       </div>
     </div>
     <!-- gallery -->
@@ -601,8 +613,8 @@
     </div>
     <!-- Slider buttons -->
     <div class="hidden items-end gap-10 max-lg:flex justify-center">
-      <img class="w-15 h-16" src="/src/icons/black_btn.svg" alt="">
-      <img class="w-15 h-16" src="/src/icons/orange_btn.svg" alt="">
+      <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/black_btn.svg" alt="">
+      <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/orange_btn.svg" alt="">
     </div>
   </section>
 
@@ -714,12 +726,12 @@
       </div>
       <!-- Slider buttons -->
       <div class="flex gap-10 justify-end max-md:justify-center max-[580px]:pt-40 max-[380px]:pt-80 max-md:hidden">
-        <img class="w-15 h-16 cursor-pointer" src="/src/icons/black_btn.svg" alt="">
-        <img class="w-15 h-16 cursor-pointer" src="/src/icons/orange_btn.svg" alt="">
+        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/black_btn.svg" alt="">
+        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/orange_btn.svg" alt="">
       </div>
       <div class="hidden gap-10 justify-end max-md:justify-center max-[580px]:pt-40 max-[380px]:pt-80 max-md:flex">
-        <img class="w-15 h-16 cursor-pointer tprev" src="/src/icons/black_btn.svg" alt="">
-        <img class="w-15 h-16 cursor-pointer tnext" src="/src/icons/orange_btn.svg" alt="">
+        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300 tprev" src="/src/icons/black_btn.svg" alt="">
+        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300 tnext" src="/src/icons/orange_btn.svg" alt="">
       </div>
     </div>
   </section>
@@ -744,7 +756,7 @@
         </form>
         <!-- button -->
         <div class="mb-5 max-sm:w-full">
-          <a class=" bg-[#FF7757] py-6 px-9 text-xl text-white max-sm:w-full rounded-xl text-center max-sm:block"
+          <a class=" bg-[#FF7757] py-6 px-9 text-xl text-white max-sm:w-full rounded-xl text-center max-sm:block transition-all duration-300 ease-in-out hover:bg-white hover:text-[#FF7757] hover:border-[#FF7757] border-2 hover:tracking-[4px]"
             href="#">Subscribe</a>
         </div>
       </div>
