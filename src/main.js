@@ -1,4 +1,4 @@
-import './style.css'
+import '/src/style.css'
 
 // ============================ NAVBAR CONTENT ============================
 const burgerContent = document.querySelector('.hamburger-content')
