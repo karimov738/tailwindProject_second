@@ -24,8 +24,7 @@ window.addEventListener('scroll', function () {
     } else {
         navbar.style.backgroundColor = 'transparent'
         navbar.style.backdropFilter = 'none'
-        burgerContent.style.backdropFilter = 'blur(20px)'
-        
+        burgerContent.style.backgroundColor = 'rgb(23 36 50 / 90%)'
     }
 })
 
@@ -45,14 +44,34 @@ const oSlides = document.querySelectorAll('.oSlide');
 const prev = document.querySelector('.prev')
 const next = document.querySelector('.next')
 
-// oSlides.forEach(function (slide, index) {
+// const tgSlides = document.querySelectorAll('.tgSlide')
+const tgNext = document.querySelector('.tgnext')
+const tgPrev = document.querySelector('.tgprev')
+
+// tgSlides.forEach(function (slide, index) {
 //     slide.style.left = `${index * 100}%`;
 // });
 
-reportWindowSize(oSlides, 1024);
+positionLeft(oSlides)
+// reportWindowSize(oSlides, 1024);
 
+// carouselClick(tgNext, tgPrev, tgSlides)
 carouselClick(next, prev, oSlides)
 // window.onresize = () => reportWindowSize(oSlides, 1024);
+
+// ============================ DESTINATIONS GALLERY ============================
+
+const gSlides = document.querySelectorAll('.gSlide')
+const gNext = document.querySelector('.gNext')
+const gPrev = document.querySelector('.gPrev')
+
+positionLeft(gSlides)
+
+// tSlides.forEach(function (slide, index) {
+//     slide.style.left = `${index * 100}%`
+// })
+
+carouselClick(gNext, gPrev, gSlides)
 
 
 // ============================ TRAVELERS EXPERIENCE ============================
@@ -120,6 +139,12 @@ function carousel(slides) {
     if (counter == slides.length) {
         counter = 0
     }
+    // if (counter < slides.length - 1) {
+    //     prevBtn.style.display = "block";
+    // } else {
+    //     nextBtn.style.display = "none";
+    // }
+
     slides.forEach(function (slide) {
         slide.style.transform = `translateX(-${counter * 100}%)`;
     });

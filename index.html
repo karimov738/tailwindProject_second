@@ -72,7 +72,8 @@
             </div>
           </div>
 
-          <img class="hamburger hidden max-lg:flex cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/hamburger.svg" alt="">
+          <img class="hamburger hidden max-lg:flex cursor-pointer hover:scale-[1.2] transition-all duration-300"
+            src="/src/icons/hamburger.svg" alt="">
         </div>
       </nav>
 
@@ -168,10 +169,11 @@
 
   <!-- POPULAR DESTINATIONS -->
   <section class="popular-destinations w-full overflow-hidden pt-35">
-    <div class="max-w-[1556px] w-full mx-auto px-6">
+    <div class="container w-full mx-auto px-6 max-md:pb-15">
       <!-- по сути можно использовать container, но это не необязательно, и усложняет задачу-->
+       <!-- короче я передумал контейнер сила, боже храни контейнер, ангела хранителя каждому контейнеру) -->
       <!-- Text Area -->
-      <div class="flex justify-between w-1/1">
+      <div class="flex justify-between w-full relative">
         <div class="grid gap-4">
           <!-- header -->
           <div class="header text-[64px] max-md:text-[54px] max-sm:text-[40px] text-[#172432] font-[Playfair_Display]">
@@ -183,15 +185,20 @@
           </div>
         </div>
         <!-- Slider buttons -->
-        <div class="flex items-end gap-10 justify-end max-lg:hidden">
-          <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/black_btn.svg" alt="">
-          <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/orange_btn.svg" alt="">
+        <div
+          class="z-1488 flex items-end gap-10 justify-end max-lg:w-[94%] max-lg:absolute max-lg:justify-center -bottom-[460%] max-[1006px]:-bottom-[380%] max-md:-bottom-[400%] max-[640px]:!-bottom-[480%] max-[540px]:!-bottom-[400%] max-[480px]:!-bottom-[280%] max-[424px]:!-bottom-[210%] max-[412px]:!-bottom-[190%] max-[338px]:!-bottom-[175%]">
+          <img class="w-15 h-16 cursor-pointer dprev hover:scale-[1.2] transition-all duration-300"
+            src="/src/icons/black_btn.svg" alt="">
+          <img class="w-15 h-16 cursor-pointer dnext hover:scale-[1.2] transition-all duration-300"
+            src="/src/icons/orange_btn.svg" alt="">
         </div>
       </div>
       <!-- places -->
       <div class="min-w-0 overflow-visible pt-40 pb-40 max-md:pb-0">
         <div class="flex gap-5 w-max items-center justify-between max-lg:w-auto">
-          <section class="flex gap-8 relative h-[500px] w-125 max-lg:w-full max-lg:overflow-x-clip max-[480px]:h-100">
+          <!-- Pictures group -->
+          <!-- card group 1 -->
+          <div class="flex gap-8 relative h-[500px] w-125 max-lg:w-full max-lg:overflow-x-clip max-[480px]:h-100">
             <!-- card 1  max-md:w-full  -->
             <div
               class="bg-[url('/src/images/monument_berlin.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px] absolute dSlide max-lg:w-full max-lg:h-[90%] max-[480px]:!h-[65%] max-lg:m-0 transition duration-300 ease-in-out">
@@ -256,24 +263,89 @@
                 </div>
               </div>
             </div>
-          </section>
+            <!-- card 5 -->
+            <div
+              class="bg-[url('/src/images/monument_berlin.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px] absolute dSlide ml-32 max-lg:w-full max-lg:h-[90%] max-[480px]:!h-[65%] max-lg:m-0 transition duration-300 ease-in-out">
+              <div class="grid gap-4">
+                <!-- header -->
+                <div class="text-white font-[Playfair_Display] text-[28px] max-sm:text-2xl">
+                  <span>Monument of Berlin</span>
+                </div>
+                <!-- location -->
+                <div class="text-white text-2xl flex gap-4 max-sm:text-lg">
+                  <span class="flex gap-4">
+                    <img src="/src/icons/geolocation.svg" alt=""> Berlin, Germany
+                  </span>
+                </div>
+              </div>
+            </div>
+            <!-- card 6 -->
+            <div
+              class="bg-[url('/src/images/millenium_bridge.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px] absolute dSlide ml-40 max-lg:w-full max-lg:h-[90%] max-[480px]:!h-[65%] max-lg:m-0 transition duration-300 ease-in-out">
+              <div class="grid gap-4">
+                <!-- header -->
+                <div class="text-white font-[Playfair_Display] text-[28px] max-sm:text-2xl">
+                  <span>Millennium Bridge</span>
+                </div>
+                <!-- location -->
+                <div class="text-white text-2xl flex gap-4 max-sm:text-lg">
+                  <span class="flex gap-4">
+                    <img src="/src/icons/geolocation.svg" alt=""> London, United Kingdom
+                  </span>
+                </div>
+              </div>
+            </div>
+            <!-- card 7 -->
+            <div
+              class="bg-[url('/src/images/rialto_bridge.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px] absolute dSlide ml-48 max-lg:w-full max-lg:h-[90%] max-[480px]:!h-[65%] max-lg:m-0 transition duration-300 ease-in-out">
+              <div class="grid gap-4">
+                <!-- header -->
+                <div class="text-white font-[Playfair_Display] text-[28px] max-sm:text-2xl">
+                  <span>Rialto Bridge</span>
+                </div>
+                <!-- location -->
+                <div class="text-white text-2xl flex gap-4 max-sm:text-lg">
+                  <span class="flex gap-4">
+                    <img src="/src/icons/geolocation.svg" alt=""> Venice, Italy
+                  </span>
+                </div>
+              </div>
+            </div>
+            <!-- card 8 -->
+            <div
+              class="bg-[url('/src/images/tagus_river.jpg')] bg-cover bg-center w-124 h-165 grid justify-start items-end px-6 pb-10 rounded-[26px] absolute dSlide  ml-56 max-lg:w-full max-lg:h-[90%] max-[480px]:!h-[65%] max-lg:m-0 transition duration-300 ease-in-out">
+              <div class="grid gap-4">
+                <!-- header -->
+                <div class="text-white font-[Playfair_Display] text-[28px]">
+                  <span>Tagus River</span>
+                </div>
+                <!-- location -->
+                <div class="text-white text-2xl flex gap-4">
+                  <span class="flex gap-4">
+                    <img src="/src/icons/geolocation.svg" alt=""> Lisbon, Portugal
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
       <!-- Slider buttons -->
-      <div class="flex items-end gap-10 pt-12 justify-center hidden max-lg:flex">
-        <img class="w-15 h-16 cursor-pointer dprev hover:scale-[1.2] transition-all duration-300" src="/src/icons/black_btn.svg" alt="">
-        <img class="w-15 h-16 cursor-pointer dnext hover:scale-[1.2] transition-all duration-300" src="/src/icons/orange_btn.svg" alt="">
-      </div>
+      <!-- <div class="flex items-end gap-10 pt-12 justify-center hidden max-lg:flex">
+       
+      </div> -->
     </div>
   </section>
 
   <!-- SPECIAL OFFER -->
-  <section class="popular-destinations container mx-auto flex flex-col px-5 py-25 gap-25">
+  <section class="popular-destinations container mx-auto flex flex-col px-5 py-25 gap-25 relative">
     <div class="flex justify-between w-full max-lg:justify-end">
       <!-- Slider buttons -->
-      <div class="flex items-end gap-10 max-lg:hidden">
-        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/black_btn.svg" alt="">
-        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/orange_btn.svg" alt="">
+      <div class="flex items-end gap-10 max-lg:absolute max-lg:w-full max-lg:justify-center max-lg:-bottom-[210%] max-sm:-bottom-[225%] max-sm:left-[1%]">
+        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300 prev"
+          src="/src/icons/black_btn.svg" alt="">
+        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300 next"
+          src="/src/icons/orange_btn.svg" alt="">
       </div>
       <!-- Text Area -->
       <div class="grid gap-4">
@@ -291,113 +363,223 @@
   </section>
 
   <!-- OFFER CARDS -->
-  <section class="flex flex-col gap-8 container mx-auto pb-35 px-5 relative items-center">
-    <!-- Cards -->
-    <div class="flex gap-8 max-lg:relative max-lg:overflow-x-clip w-full">
-      <!-- Card 1-->
-      <div
-        class="flex flex-col w-[496px] h-[628px] bg-[#FFF8F1] rounded-[26px] max-lg:absolute oSlide max-lg:w-full transition duration-300 ease-in-out">
-        <!-- card bg-->
-        <div class="bg-[url('/src/images/lisbon.jpg')] bg-cover bg-center h-45/100 rounded-tl-[26px] rounded-tr-[26px]">
-        </div>
-        <!-- card cover -->
-        <div class="px-6 py-10 grid gap-6">
-          <!-- location und rating-->
-          <div class="grid gap-2 text-[28px] font-[Mulish] text-[#767E86]">
-            <span>Lisbon, Portugal</span>
-            <img src="/src/icons/Rating.svg" alt="">
+  <section class="flex flex-col gap-8 container mx-auto pb-140 px-5 max-lg:pb-30 items-center">
+    <!-- Cards Group -->
+    <div class="flex relative w-full overflow-x-clip">
+      <!-- Cards group 1 -->
+      <div class="flex gap-8 w-full absolute tgSlide transition-all duration-300">
+        <!-- Card 1-->
+        <div
+          class="flex flex-col w-[496px] h-[628px] max-[480px]:h-[675px] bg-[#FFF8F1] rounded-[26px] max-lg:absolute oSlide max-lg:w-full transition duration-300 ease-in-out">
+          <!-- card bg-->
+          <div
+            class="bg-[url('/src/images/lisbon.jpg')] bg-cover bg-center h-45/100 rounded-tl-[26px] rounded-tr-[26px] w-119 max-2xl:w-97 max-xl:w-76 max-lg:w-full">
           </div>
-          <!-- text -->
-          <div class="text-[#172432] text-lg">
-            <span>5 nights and 4 days in 5 star hotel, breakfast and lunch included. Very popular during the
-              renaissance.
-              Passage and going through the cites of the world in classical literature.
-            </span>
-          </div>
-          <!-- price and button -->
-          <div class="flex justify-between items-center max-[400px]:flex-col max-[400px]:items-start">
-            <div class="flex items-center gap-2">
-              <span class="text-xl text-[#767E86]">From</span>
-              <span class="text-[40px] text-[#FF7757] max-xl:text-[28px]">€500</span>
+          <!-- card cover -->
+          <div class="px-6 py-10 grid gap-6">
+            <!-- location und rating-->
+            <div class="grid gap-2 text-[28px] font-[Mulish] text-[#767E86]">
+              <span>Lisbon, Portugal</span>
+              <img src="/src/icons/Rating.svg" alt="">
             </div>
-            <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white max-xl:px-6 max-xl:py-4 transition-all duration-300 ease-in-out hover:bg-white hover:text-[#FF7757] hover:border-[#FF7757] border-2 max-lg:hover:tracking-[4px]" href="#">DETAILS</a>
+            <!-- text -->
+            <div class="text-[#172432] text-lg">
+              <span>5 nights and 4 days in 5 star hotel, breakfast and lunch included. Very popular during the
+                renaissance.
+                Passage and going through the cites of the world in classical literature.
+              </span>
+            </div>
+            <!-- price and button -->
+            <div class="flex justify-between items-center max-[400px]:flex-col max-[400px]:items-start">
+              <div class="flex items-center gap-2">
+                <span class="text-xl text-[#767E86]">From</span>
+                <span class="text-[40px] text-[#FF7757] max-xl:text-[28px]">€500</span>
+              </div>
+              <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white max-xl:px-6 max-xl:py-4 transition-all duration-300 ease-in-out hover:bg-white hover:text-[#FF7757] hover:border-[#FF7757] border-2 max-lg:hover:tracking-[4px]"
+                href="#">DETAILS</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2-->
+        <div
+          class="flex flex-col w-[496px] h-[628px] bg-[#FFF8F1] rounded-[26px] max-lg:absolute oSlide max-lg:w-full transition duration-300 ease-in-out">
+          <!-- card bg-->
+          <div
+            class="bg-[url('/src/images/athens.jpg')] bg-cover bg-center h-45/100 rounded-tl-[26px] rounded-tr-[26px] w-119 max-2xl:w-97 max-xl:w-77 max-lg:w-full">
+          </div>
+          <!-- card cover -->
+          <div class="px-6 py-10 grid gap-6">
+            <!-- location und rating-->
+            <div class="grid gap-2 text-[28px] font-[Mulish] text-[#767E86]">
+              <span>Athens, Greece</span>
+              <img src="/src/icons/Rating.svg" alt="">
+            </div>
+            <!-- text -->
+            <div class="text-[#172432] text-lg">
+              <span>5 nights and 4 days in 5 star hotel, breakfast and lunch included. Very popular during the
+                renaissance.
+                Passage and going through the cites of the world in classical literature.
+              </span>
+            </div>
+            <!-- price and button -->
+            <div class="flex justify-between items-center max-[400px]:flex-col max-[400px]:items-start">
+              <div class="flex items-center gap-2">
+                <span class="text-xl text-[#767E86]">From</span>
+                <span class="text-[40px] text-[#FF7757] max-xl:text-[28px]">€800</span>
+              </div>
+              <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white max-xl:px-6 max-xl:py-4 transition-all duration-300 ease-in-out hover:bg-white hover:text-[#FF7757] hover:border-[#FF7757] border-2 max-lg:hover:tracking-[4px]"
+                href="#">DETAILS</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3-->
+        <div
+          class="flex flex-col w-[496px] h-[628px] bg-[#FFF8F1] rounded-[26px] max-lg:absolute oSlide max-lg:w-full transition duration-300 ease-in-out">
+          <!-- card bg-->
+          <div
+            class="bg-[url('/src/images/rome.jpg')] bg-cover bg-center h-45/100 rounded-tl-[26px] rounded-tr-[26px] w-119 max-2xl:w-97 max-xl:w-77 max-lg:w-full">
+          </div>
+          <!-- card cover -->
+          <div class="px-6 py-10 grid gap-6">
+            <!-- location und rating-->
+            <div class="grid gap-2 text-[28px] font-[Mulish] text-[#767E86]">
+              <span>Rome, Italy</span>
+              <img src="/src/icons/Rating.svg" alt="">
+            </div>
+            <!-- text -->
+            <div class="text-[#172432] text-lg">
+              <span>5 nights and 4 days in 5 star hotel, breakfast and lunch included. Very popular during the
+                renaissance.
+                Passage and going through the cites of the world in classical literature.
+              </span>
+            </div>
+            <!-- price and button -->
+            <div
+              class="flex justify-between items-center max-[400px]:flex-col max-[400px]:items-start max-[400px]:gap-5">
+              <div class="flex items-center gap-2">
+                <span class="text-xl text-[#767E86]">From</span>
+                <span class="text-[40px] text-[#FF7757] max-xl:text-[28px]">€750</span>
+              </div>
+              <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white max-xl:px-6 max-xl:py-4 transition-all duration-300 ease-in-out hover:bg-white hover:text-[#FF7757] hover:border-[#FF7757] border-2 max-lg:hover:tracking-[4px]"
+                href="#">DETAILS</a>
+            </div>
+            </di>
+          </div>
+        </div>
+        <!-- Card 4-->
+        <div
+          class="flex flex-col w-[496px] h-[628px] bg-[#FFF8F1] rounded-[26px] max-lg:absolute oSlide max-lg:w-full transition duration-300 ease-in-out">
+          <!-- card bg-->
+          <div
+            class="bg-[url('/src/images/lisbon.jpg')] bg-cover bg-center h-45/100 rounded-tl-[26px] rounded-tr-[26px] w-119 max-2xl:w-97 max-xl:w-77 max-lg:w-full">
+          </div>
+          <!-- card cover -->
+          <div class="px-6 py-10 grid gap-6">
+            <!-- location und rating-->
+            <div class="grid gap-2 text-[28px] font-[Mulish] text-[#767E86]">
+              <span>Lisbon, Portugal</span>
+              <img src="/src/icons/Rating.svg" alt="">
+            </div>
+            <!-- text -->
+            <div class="text-[#172432] text-lg">
+              <span>5 nights and 4 days in 5 star hotel, breakfast and lunch included. Very popular during the
+                renaissance.
+                Passage and going through the cites of the world in classical literature.
+              </span>
+            </div>
+            <!-- price and button -->
+            <div class="flex justify-between items-center max-[400px]:flex-col max-[400px]:items-start">
+              <div class="flex items-center gap-2">
+                <span class="text-xl text-[#767E86]">From</span>
+                <span class="text-[40px] text-[#FF7757] max-xl:text-[28px]">€500</span>
+              </div>
+              <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white max-xl:px-6 max-xl:py-4 transition-all duration-300 ease-in-out hover:bg-white hover:text-[#FF7757] hover:border-[#FF7757] border-2 max-lg:hover:tracking-[4px]"
+                href="#">DETAILS</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5-->
+        <div
+          class="flex flex-col w-[496px] h-[628px] bg-[#FFF8F1] rounded-[26px] max-lg:absolute oSlide max-lg:w-full transition duration-300 ease-in-out">
+          <!-- card bg-->
+          <div
+            class="bg-[url('/src/images/athens.jpg')] bg-cover bg-center h-45/100 rounded-tl-[26px] rounded-tr-[26px] w-119 max-2xl:w-97 max-xl:w-77 max-lg:w-full">
+          </div>
+          <!-- card cover -->
+          <div class="px-6 py-10 grid gap-6">
+            <!-- location und rating-->
+            <div class="grid gap-2 text-[28px] font-[Mulish] text-[#767E86]">
+              <span>Athens, Greece</span>
+              <img src="/src/icons/Rating.svg" alt="">
+            </div>
+            <!-- text -->
+            <div class="text-[#172432] text-lg">
+              <span>5 nights and 4 days in 5 star hotel, breakfast and lunch included. Very popular during the
+                renaissance.
+                Passage and going through the cites of the world in classical literature.
+              </span>
+            </div>
+            <!-- price and button -->
+            <div class="flex justify-between items-center max-[400px]:flex-col max-[400px]:items-start">
+              <div class="flex items-center gap-2">
+                <span class="text-xl text-[#767E86]">From</span>
+                <span class="text-[40px] text-[#FF7757] max-xl:text-[28px]">€800</span>
+              </div>
+              <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white max-xl:px-6 max-xl:py-4 transition-all duration-300 ease-in-out hover:bg-white hover:text-[#FF7757] hover:border-[#FF7757] border-2 max-lg:hover:tracking-[4px]"
+                href="#">DETAILS</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6-->
+        <div
+          class="flex flex-col w-[496px] h-[628px] bg-[#FFF8F1] rounded-[26px] max-lg:absolute oSlide max-lg:w-full transition duration-300 ease-in-out">
+          <!-- card bg-->
+          <div class="bg-[url('/src/images/rome.jpg')] bg-cover bg-center h-45/100 rounded-tl-[26px] rounded-tr-[26px] w-119 max-2xl:w-97 max-xl:w-77 max-lg:w-full">
+          </div>
+          <!-- card cover -->
+          <div class="px-6 py-10 grid gap-6">
+            <!-- location und rating-->
+            <div class="grid gap-2 text-[28px] font-[Mulish] text-[#767E86]">
+              <span>Rome, Italy</span>
+              <img src="/src/icons/Rating.svg" alt="">
+            </div>
+            <!-- text -->
+            <div class="text-[#172432] text-lg">
+              <span>5 nights and 4 days in 5 star hotel, breakfast and lunch included. Very popular during the
+                renaissance.
+                Passage and going through the cites of the world in classical literature.
+              </span>
+            </div>
+            <!-- price and button -->
+            <div
+              class="flex justify-between items-center max-[400px]:flex-col max-[400px]:items-start max-[400px]:gap-5">
+              <div class="flex items-center gap-2">
+                <span class="text-xl text-[#767E86]">From</span>
+                <span class="text-[40px] text-[#FF7757] max-xl:text-[28px]">€750</span>
+              </div>
+              <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white max-xl:px-6 max-xl:py-4 transition-all duration-300 ease-in-out hover:bg-white hover:text-[#FF7757] hover:border-[#FF7757] border-2 max-lg:hover:tracking-[4px]"
+                href="#">DETAILS</a>
+            </div>
           </div>
         </div>
       </div>
 
-      <!-- Card 2-->
-      <div
-        class="flex flex-col w-[496px] h-[628px] bg-[#FFF8F1] rounded-[26px] max-lg:absolute oSlide max-lg:w-full transition duration-300 ease-in-out">
-        <!-- card bg-->
-        <div class="bg-[url('/src/images/athens.jpg')] bg-cover bg-center h-45/100 rounded-tl-[26px] rounded-tr-[26px]">
-        </div>
-        <!-- card cover -->
-        <div class="px-6 py-10 grid gap-6">
-          <!-- location und rating-->
-          <div class="grid gap-2 text-[28px] font-[Mulish] text-[#767E86]">
-            <span>Athens, Greece</span>
-            <img src="/src/icons/Rating.svg" alt="">
-          </div>
-          <!-- text -->
-          <div class="text-[#172432] text-lg">
-            <span>5 nights and 4 days in 5 star hotel, breakfast and lunch included. Very popular during the
-              renaissance.
-              Passage and going through the cites of the world in classical literature.
-            </span>
-          </div>
-          <!-- price and button -->
-          <div class="flex justify-between items-center max-[400px]:flex-col max-[400px]:items-start">
-            <div class="flex items-center gap-2">
-              <span class="text-xl text-[#767E86]">From</span>
-              <span class="text-[40px] text-[#FF7757] max-xl:text-[28px]">€800</span>
-            </div>
-            <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white max-xl:px-6 max-xl:py-4 transition-all duration-300 ease-in-out hover:bg-white hover:text-[#FF7757] hover:border-[#FF7757] border-2 max-lg:hover:tracking-[4px]" href="#">DETAILS</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 3-->
-      <div
-        class="flex flex-col w-[496px] h-[628px] bg-[#FFF8F1] rounded-[26px] max-lg:absolute oSlide max-lg:w-full transition duration-300 ease-in-out">
-        <!-- card bg-->
-        <div class="bg-[url('/src/images/rome.jpg')] bg-cover bg-center h-45/100 rounded-tl-[26px] rounded-tr-[26px]">
-        </div>
-        <!-- card cover -->
-        <div class="px-6 py-10 grid gap-6">
-          <!-- location und rating-->
-          <div class="grid gap-2 text-[28px] font-[Mulish] text-[#767E86]">
-            <span>Rome, Italy</span>
-            <img src="/src/icons/Rating.svg" alt="">
-          </div>
-          <!-- text -->
-          <div class="text-[#172432] text-lg">
-            <span>5 nights and 4 days in 5 star hotel, breakfast and lunch included. Very popular during the
-              renaissance.
-              Passage and going through the cites of the world in classical literature.
-            </span>
-          </div>
-          <!-- price and button -->
-          <div class="flex justify-between items-center max-[400px]:flex-col max-[400px]:items-start max-[400px]:gap-5">
-            <div class="flex items-center gap-2">
-              <span class="text-xl text-[#767E86]">From</span>
-              <span class="text-[40px] text-[#FF7757] max-xl:text-[28px]">€750</span>
-            </div>
-            <a class="bg-[#FF7654] px-10 py-5 rounded-xl text-white max-xl:px-6 max-xl:py-4 transition-all duration-300 ease-in-out hover:bg-white hover:text-[#FF7757] hover:border-[#FF7757] border-2 max-lg:hover:tracking-[4px]" href="#">DETAILS</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Slider buttons -->
-    <div class="hidden items-end gap-10 max-lg:flex absolute -bottom-150">
-      <img class="w-15 h-16 prev cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/black_btn.svg" alt="">
-      <img class="w-15 h-16 next cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/orange_btn.svg" alt="">
-    </div>
+      <!-- Slider buttons -->
+      <!-- <div class="hidden items-end gap-10 max-lg:flex absolute -bottom-150">
+        <img class="w-15 h-16 prev cursor-pointer hover:scale-[1.2] transition-all duration-300"
+          src="/src/icons/black_btn.svg" alt="">
+        <img class="w-15 h-16 next cursor-pointer hover:scale-[1.2] transition-all duration-300"
+          src="/src/icons/orange_btn.svg" alt="">
+      </div> -->
   </section>
 
 
   <!-- OUR BLOG -->
-  <section class="our-blog container mx-auto flex flex-col py-35 gap-25 px-5 max-lg:pt-150 max-lg:mt-50">
+  <section class="our-blog container mx-auto flex flex-col py-35 gap-25 px-5 max-lg:pt-115 max-lg:mt-50">
     <!-- Text Area -->
     <div class="flex justify-between w-1/1">
       <div class="grid gap-4">
@@ -443,7 +625,7 @@
   </section>
 
   <!-- TRIP PLANNERS -->
-  <section class="w-full overflow-hidden py-35">
+  <section class="w-full overflow-hidden">
     <div class="container w-full mx-auto px-6">
       <!-- trip content -->
       <div class="flex max-lg:flex-col items-center gap-10 w-35/100 max-lg:w-full">
@@ -567,9 +749,9 @@
   </section>
 
   <!-- DESTINATION GALLERY -->
-  <section class="gallery container mx-auto flex flex-col py-35 px-5 gap-25">
+  <section class="gallery container mx-auto flex flex-col py-35 px-5 pb-150 gap-25 max-lg:pb-400">
     <!-- top -->
-    <div class="flex justify-between w-1/1">
+    <div class="flex justify-between w-full relative">
       <!-- Text Area -->
       <div class="grid gap-4">
         <!-- header -->
@@ -582,40 +764,76 @@
         </div>
       </div>
       <!-- Slider buttons -->
-      <div class="flex items-end gap-10 max-lg:hidden">
-        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/black_btn.svg" alt="">
-        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/orange_btn.svg" alt="">
+      <div
+        class="flex items-end gap-10 max-lg:absolute max-lg:justify-center max-lg:w-full -bottom-[1150%] max-md:-bottom-[1250%] max-sm:-bottom-[1470%] max-[388px]:!-bottom-[970%]">
+        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300 gPrev"
+          src="/src/icons/black_btn.svg" alt="">
+        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300 gNext"
+          src="/src/icons/orange_btn.svg" alt="">
       </div>
     </div>
-    <!-- gallery -->
-    <div class="flex items-center justify-between gap-8 max-lg:flex-col">
-      <!-- picture 1 -->
-      <div class="w-1/4 max-lg:w-full">
-        <img class="w-full h-142 max-[1440px]:h-117 max-xl:h-88 object-cover rounded-[26px] brightness-80"
-          src="src/images/guy_in_gallery.jpg" alt="">
+    <!-- Galley Group -->
+    <div class="flex relative overflow-x-clip">
+      <!-- gallery 1-->
+      <div
+        class="flex w-full items-center justify-between gap-8 max-lg:flex-col absolute gSlide transition-all duration-300">
+        <!-- picture 1 -->
+        <div class=" max-lg:w-full">
+          <img class="w-full h-142 max-[1440px]:h-117 max-xl:h-88 object-cover rounded-[26px] brightness-80"
+            src="src/images/guy_in_gallery.jpg" alt="">
+        </div>
+        <!-- picture 2 -->
+        <div class=" max-lg:w-full pb-18 max-lg:p-px">
+          <img class="w-full h-142 max-[1440px]:h-117 max-xl:h-88 object-cover rounded-[26px] brightness-80"
+            src="src/images/happy_couple.jpg" alt="">
+        </div>
+        <!-- picture 3 -->
+        <div class=" max-lg:w-full">
+          <img class="w-full h-142 max-[1440px]:h-117 max-xl:h-88 object-cover rounded-[26px] brightness-80"
+            src="src/images/narrow_street.jpg" alt="">
+        </div>
+        <!-- picture 4 -->
+        <div class=" max-lg:w-full">
+          <img
+            class="w-full h-142 max-[1440px]:h-117 max-xl:h-88 max-[500px]:h-80 object-cover rounded-[26px] brightness-80"
+            src="src/images/photographer.jpg" alt="">
+        </div>
       </div>
-      <!-- picture 2 -->
-      <div class="w-1/4 max-lg:w-full pb-18 max-lg:p-px">
-        <img class="w-full h-142 max-[1440px]:h-117 max-xl:h-88 object-cover rounded-[26px] brightness-80"
-          src="src/images/happy_couple.jpg" alt="">
-      </div>
-      <!-- picture 3 -->
-      <div class="w-1/4 max-lg:w-full">
-        <img class="w-full h-142 max-[1440px]:h-117 max-xl:h-88 object-cover rounded-[26px] brightness-80"
-          src="src/images/narrow_street.jpg" alt="">
-      </div>
-      <!-- picture 4 -->
-      <div class="w-1/4 max-lg:w-full">
-        <img
-          class="w-full h-142 max-[1440px]:h-117 max-xl:h-88 max-[500px]:h-80 object-cover rounded-[26px] brightness-80"
-          src="src/images/photographer.jpg" alt="">
+
+      <!-- gallery 2-->
+      <div
+        class="flex w-full items-center justify-between gap-8 max-lg:flex-col absolute gSlide transition-all duration-300 pl-3">
+        <!-- picture 1 -->
+        <div class=" max-lg:w-full">
+          <img class="w-full h-142 max-[1440px]:h-117 max-xl:h-88 object-cover rounded-[26px] brightness-80"
+            src="src/images/guy_in_gallery.jpg" alt="">
+        </div>
+        <!-- picture 2 -->
+        <div class=" max-lg:w-full pb-18 max-lg:p-px">
+          <img class="w-full h-142 max-[1440px]:h-117 max-xl:h-88 object-cover rounded-[26px] brightness-80"
+            src="src/images/happy_couple.jpg" alt="">
+        </div>
+        <!-- picture 3 -->
+        <div class=" max-lg:w-full">
+          <img class="w-full h-142 max-[1440px]:h-117 max-xl:h-88 object-cover rounded-[26px] brightness-80"
+            src="src/images/narrow_street.jpg" alt="">
+        </div>
+        <!-- picture 4 -->
+        <div class=" max-lg:w-full">
+          <img
+            class="w-full h-142 max-[1440px]:h-117 max-xl:h-88 max-[500px]:h-80 object-cover rounded-[26px] brightness-80"
+            src="src/images/photographer.jpg" alt="">
+        </div>
       </div>
     </div>
+
     <!-- Slider buttons -->
-    <div class="hidden items-end gap-10 max-lg:flex justify-center">
-      <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/black_btn.svg" alt="">
-      <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/orange_btn.svg" alt="">
-    </div>
+    <!-- <div class="hidden items-end gap-10 max-lg:flex justify-center">
+      <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/black_btn.svg"
+        alt="">
+      <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300"
+        src="/src/icons/orange_btn.svg" alt="">
+    </div> -->
   </section>
 
   <!-- TRAVELERS EXPERIENCE -->
@@ -722,17 +940,189 @@
               </div>
             </div>
           </div>
+          <!-- person 4 -->
+          <div class="tSlide max-md:w-full max-md:absolute top-0 transition duration-300 ease-in-out">
+            <div class="w-166 relative max-md:w-full">
+              <div class="px-10 absolute -top-15">
+                <img class="w-25 h-25 rounded-full" src="/src/images/latin_guy.png" alt="">
+              </div>
+              <!-- text area -->
+              <div class="flex flex-col gap-5 text-[#767E86] bg-[#F5F6F7] px-10 pt-15 pb-10 rounded-xl">
+                <!-- text -->
+                <div class="text-lg">
+                  <span>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain
+                    was
+                    born and I will give you a complete account of the system and expound the actual teachings of the
+                    great explorer of the truth, the master- builder of human happiness.
+                  </span>
+                </div>
+                <!-- rating -->
+                <div>
+                  <img src="/src/icons/Rating.svg" alt="">
+                </div>
+                <!-- info -->
+                <div class="flex flex-col">
+                  <span class="text-2xl">John Doe</span>
+                  <span class="text-lg">Accountant</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- person 5 -->
+          <div class="tSlide max-md:w-full max-md:absolute top-0 max-sm:w-full transition duration-300 ease-in-out">
+            <div class="w-166 relative max-md:w-full">
+              <div class="px-10 absolute -top-15">
+                <img class="w-25 h-25 rounded-full" src="/src/images/kim_chen_un.png" alt="">
+              </div>
+              <!-- text area -->
+              <div class="flex flex-col gap-5 text-[#767E86] bg-[#F5F6F7] px-10 pt-15 pb-10 rounded-xl">
+                <!-- text -->
+                <div class="text-lg">
+                  <span>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain
+                    was
+                    born and I will give you a complete account of the system and expound the actual teachings of the
+                    great explorer of the truth, the master- builder of human happiness.
+                  </span>
+                </div>
+                <!-- rating -->
+                <div>
+                  <img src="/src/icons/Rating.svg" alt="">
+                </div>
+                <!-- info -->
+                <div class="flex flex-col">
+                  <span class="text-2xl">John Smith</span>
+                  <span class="text-lg">Journalist, HWO News</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- person 6 -->
+          <div class="tSlide max-md:w-full max-md:absolute top-0 max-sm:w-full transition duration-300 ease-in-out">
+            <div class="w-166 relative max-md:w-full">
+              <div class="px-10 absolute -top-15">
+                <img class="w-25 h-25 rounded-full" src="/src/images/nastya.png" alt="">
+              </div>
+              <!-- text area -->
+              <div class="flex flex-col gap-5 text-[#767E86] bg-[#F5F6F7] px-10 pt-15 pb-10 rounded-xl">
+                <!-- text -->
+                <div class="text-lg">
+                  <span>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain
+                    was
+                    born and I will give you a complete account of the system and expound the actual teachings of the
+                    great explorer of the truth, the master- builder of human happiness.
+                  </span>
+                </div>
+                <!-- rating -->
+                <div>
+                  <img src="/src/icons/Rating.svg" alt="">
+                </div>
+                <!-- info -->
+                <div class="flex flex-col">
+                  <span class="text-2xl">Tamara Bellis</span>
+                  <span class="text-lg">Managing Director, JTH</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- person 7 -->
+          <div class="tSlide max-md:w-full max-md:absolute top-0 transition duration-300 ease-in-out">
+            <div class="w-166 relative max-md:w-full">
+              <div class="px-10 absolute -top-15">
+                <img class="w-25 h-25 rounded-full" src="/src/images/latin_guy.png" alt="">
+              </div>
+              <!-- text area -->
+              <div class="flex flex-col gap-5 text-[#767E86] bg-[#F5F6F7] px-10 pt-15 pb-10 rounded-xl">
+                <!-- text -->
+                <div class="text-lg">
+                  <span>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain
+                    was
+                    born and I will give you a complete account of the system and expound the actual teachings of the
+                    great explorer of the truth, the master- builder of human happiness.
+                  </span>
+                </div>
+                <!-- rating -->
+                <div>
+                  <img src="/src/icons/Rating.svg" alt="">
+                </div>
+                <!-- info -->
+                <div class="flex flex-col">
+                  <span class="text-2xl">John Doe</span>
+                  <span class="text-lg">Accountant</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- person 8 -->
+          <div class="tSlide max-md:w-full max-md:absolute top-0 max-sm:w-full transition duration-300 ease-in-out">
+            <div class="w-166 relative max-md:w-full">
+              <div class="px-10 absolute -top-15">
+                <img class="w-25 h-25 rounded-full" src="/src/images/kim_chen_un.png" alt="">
+              </div>
+              <!-- text area -->
+              <div class="flex flex-col gap-5 text-[#767E86] bg-[#F5F6F7] px-10 pt-15 pb-10 rounded-xl">
+                <!-- text -->
+                <div class="text-lg">
+                  <span>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain
+                    was
+                    born and I will give you a complete account of the system and expound the actual teachings of the
+                    great explorer of the truth, the master- builder of human happiness.
+                  </span>
+                </div>
+                <!-- rating -->
+                <div>
+                  <img src="/src/icons/Rating.svg" alt="">
+                </div>
+                <!-- info -->
+                <div class="flex flex-col">
+                  <span class="text-2xl">John Smith</span>
+                  <span class="text-lg">Journalist, HWO News</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- person 9 -->
+          <div class="tSlide max-md:w-full max-md:absolute top-0 max-sm:w-full transition duration-300 ease-in-out">
+            <div class="w-166 relative max-md:w-full">
+              <div class="px-10 absolute -top-15">
+                <img class="w-25 h-25 rounded-full" src="/src/images/nastya.png" alt="">
+              </div>
+              <!-- text area -->
+              <div class="flex flex-col gap-5 text-[#767E86] bg-[#F5F6F7] px-10 pt-15 pb-10 rounded-xl">
+                <!-- text -->
+                <div class="text-lg">
+                  <span>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain
+                    was
+                    born and I will give you a complete account of the system and expound the actual teachings of the
+                    great explorer of the truth, the master- builder of human happiness.
+                  </span>
+                </div>
+                <!-- rating -->
+                <div>
+                  <img src="/src/icons/Rating.svg" alt="">
+                </div>
+                <!-- info -->
+                <div class="flex flex-col">
+                  <span class="text-2xl">Tamara Bellis</span>
+                  <span class="text-lg">Managing Director, JTH</span>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
       <!-- Slider buttons -->
-      <div class="flex gap-10 justify-end max-md:justify-center max-[580px]:pt-40 max-[380px]:pt-80 max-md:hidden">
-        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/black_btn.svg" alt="">
-        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300" src="/src/icons/orange_btn.svg" alt="">
+      <div class="flex gap-10 justify-end max-md:justify-center max-[580px]:pt-40 max-[380px]:pt-80 ">
+        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300 tprev"
+          src="/src/icons/black_btn.svg" alt="">
+        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300 tnext"
+          src="/src/icons/orange_btn.svg" alt="">
       </div>
-      <div class="hidden gap-10 justify-end max-md:justify-center max-[580px]:pt-40 max-[380px]:pt-80 max-md:flex">
-        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300 tprev" src="/src/icons/black_btn.svg" alt="">
-        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300 tnext" src="/src/icons/orange_btn.svg" alt="">
-      </div>
+      <!-- <div class="hidden gap-10 justify-end max-md:justify-center max-[580px]:pt-40 max-[380px]:pt-80 max-md:flex">
+        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300 tprev"
+          src="/src/icons/black_btn.svg" alt="">
+        <img class="w-15 h-16 cursor-pointer hover:scale-[1.2] transition-all duration-300 tnext"
+          src="/src/icons/orange_btn.svg" alt="">
+      </div> -->
     </div>
   </section>
 
