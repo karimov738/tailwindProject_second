@@ -28,6 +28,79 @@ window.addEventListener('scroll', function () {
     }
 })
 
+// ============================ SHOWCASE TEXT AREA ============================
+
+const textSlide = document.querySelectorAll('.textSlide')
+const sliderContainer = document.querySelector('.showcase-slider')
+// console.log(textSlide)
+// console.log(sliderContainer)
+
+textSlide.forEach(function (slide, index) {
+    slide.style.top = `${index * 100}%`
+})
+
+generateSlideBtns(textSlide, sliderContainer, 'index')
+
+let btn = document.querySelectorAll('.btn')
+btn[0].classList.add('active')
+
+btn.forEach((button, index) => {
+    button.addEventListener('click', () => {
+        clickBtn(textSlide, btn, index)
+    });
+});
+
+// да я спиздил свой код из своего прошлого проекта, и шо?
+function generateSlideBtns(slides = [], btnContainer, key = 'index') {
+    let result = ''     // по началу мы имеем пустой result
+    for (let i = 0; i < slides.length; i++) {       // длина наших слайдов 3, если i меньше длины слайдов выполнить код ниже
+        result += `<div class="btn" data-${key}="${i}"></div>`      // если условие сверху выполяются, в result добавляется html: конетейнер "dot" с data-set(key) и индекс
+        // фунция выполняется несколько раз пока условие не будет равна false
+    }
+    btnContainer.innerHTML = result        //  потом мы пихаем в контейнер dots все содержимое переменной result 
+    // и все содержимое по сути добавится в html, но в браузере
+}
+
+// function clickBtn(e, slides, dots, key = 'index') {
+//     if (e.target.classList.contains('btn')) {
+//         const index = Number(e.target.dataset[key])
+//         slides.forEach(function (slide, slideIndex) {
+//             slide.style.top = `${(slideIndex - index) * 100}%`
+//         });
+//         dots.forEach(function (btn) {
+//             btn.classList.remove('active')
+//         });
+//         e.target.classList.add('active')
+//     }
+// }
+
+let intervalID
+function clickBtn(slides, dots, index) {
+    slides.forEach(function (slide, slideIndex) {
+        slide.style.top = `${(slideIndex - index) * 100}%`
+    })
+    dots.forEach(function (btn) {
+        btn.classList.remove('active')
+    })
+    dots[index].classList.add('active')
+}
+
+function autoSliderDisable() {
+    clearInterval(intervalID)
+    if (window.innerWidth > 640) {
+        let index = 0
+        intervalID = setInterval(() => {
+            index++
+            if (index >= textSlide.length) {
+                index = 0
+            }
+            clickBtn(textSlide, btn, index)
+        }, 3000)
+    }
+}
+
+autoSliderDisable()
+
 // ============================ POPULAR DESTINATIONS ============================
 
 const dSlides = document.querySelectorAll('.dSlide');
@@ -129,7 +202,8 @@ window.onresize = function () {
     windowSize(tSlides, 768)
 
     getOutHamburger()
-};
+    autoSliderDisable()
+}
 
 // slider functions
 
@@ -161,9 +235,6 @@ function carouselClick(next, prev, slides) {
         carousel(slides)
     })
 }
-
-
-
 
 
 

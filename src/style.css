@@ -77,6 +77,17 @@
   display: flex;
 }
 
+.showcase-slider .active {
+  background-color: #FF7757;
+}
+
+.btn {
+  background-color: white;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  cursor: pointer;
+}
 
 
 
