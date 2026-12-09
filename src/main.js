@@ -213,6 +213,11 @@ function carousel(slides) {
     if (counter == slides.length) {
         counter = 0
     }
+
+    if (counter < 0) {
+        counter++
+    }
+
     // if (counter < slides.length - 1) {
     //     prevBtn.style.display = "block";
     // } else {

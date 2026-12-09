@@ -89,6 +89,12 @@
   cursor: pointer;
 }
 
+@media (min-width: 1024px) {
+    .hamburger-content {
+        display: none !important;
+    }
+}
+
 
 
 /* :root {
