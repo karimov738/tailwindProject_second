@@ -26,19 +26,19 @@
               <a class="text-white text-xl font-medium border-b-3 border-[#FF7757] hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:-translate-y-2 py-2"
                 href="#">Home</a>
               <a class="text-white text-xl hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:-translate-y-2 py-2"
-                href="#">Explore</a>
+                href="#explore">Explore</a>
               <a class="text-white text-xl hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:-translate-y-2 py-2"
-                href="#">Travel</a>
+                href="#travel">Travel</a>
               <a class="text-white text-xl hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:-translate-y-2 py-2"
-                href="#">Blog</a>
+                href="#blog">Blog</a>
               <a class="text-white text-xl hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:-translate-y-2 py-2"
-                href="#">Pricing</a>
+                href="#pricing">Pricing</a>
             </ul>
           </div>
           <!-- buttons -->
           <div class="nav-buttons flex items-center gap-9 max-lg:hidden">
             <a class="text-white text-xl hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:-translate-y-2 py-2 px-1"
-              href="#">Login</a>
+              href="#login">Login</a>
             <a class="btn-main text-white bg-[#FF7757] text-white text-xl font-normal px-8 py-5 rounded-xl transition-all duration-300 ease-in-out hover:bg-white hover:text-[#FF7757] border-2 border-[#FF7757]"
               href="#">Sign
               up</a>
@@ -53,19 +53,19 @@
                 <a class="text-white text-xl font-medium w-full hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 py-5 transition-all duration-200 hover:text-[#a3a2a2]"
                   href="#">Home</a>
                 <a class="text-white text-xl w-full py-5 hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:text-[#a3a2a2]"
-                  href="#">Explore</a>
+                  href="#explore">Explore</a>
                 <a class="text-white text-xl w-full py-5 hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:text-[#a3a2a2]"
-                  href="#">Travel</a>
+                  href="#travel">Travel</a>
                 <a class="text-white text-xl w-full py-5 hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:text-[#a3a2a2]"
-                  href="#">Blog</a>
+                  href="#blog">Blog</a>
                 <a class="text-white text-xl w-full py-5 hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:text-[#a3a2a2]"
-                  href="#">Pricing</a>
+                  href="#pricing">Pricing</a>
               </ul>
             </div>
             <!-- buttons -->
             <div class="nav-buttons flex items-start gap-4 w-full flex-col">
               <a class="text-white text-xl text-gray w-full py-5 hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] hover:bg-white/10 transition-all duration-200 hover:text-[#a3a2a2]"
-                href="#">Login</a>
+                href="#login">Login</a>
               <a class="btn-main text-white bg-[#FF7757] text-white text-xl font-normal px-8 py-5 rounded-xl transition-all duration-300 ease-in-out hover:bg-white hover:text-[#FF7757] border-2 border-[#FF7757]"
                 href="#">Sign
                 up</a>
@@ -212,7 +212,7 @@
   </div>
 
   <!-- POPULAR DESTINATIONS -->
-  <section class="popular-destinations w-full overflow-hidden pt-35">
+  <section id="explore" class="popular-destinations w-full overflow-hidden pt-35">
     <div class="container w-full mx-auto px-6 max-md:pb-15">
       <!-- по сути можно использовать container, но это не необязательно, и усложняет задачу-->
       <!-- короче я передумал, контейнер сила, боже храни контейнер, ангела хранителя каждому контейнеру) -->
@@ -383,7 +383,7 @@
 
   <!-- SPECIAL OFFER -->
   <section
-    class="popular-destinations container mx-auto flex flex-col px-5 py-25 pt-10 max-sm:pt-10 max-[480px]:!pt-0 gap-25 relative">
+    id="pricing" class="popular-destinations container mx-auto flex flex-col px-5 py-30 max-sm:pt-10 max-[480px]:!pt-0 gap-25 relative">
     <div class="flex justify-between w-full max-lg:justify-end">
       <!-- Slider buttons -->
       <div
@@ -625,7 +625,7 @@
   </section>
 
   <!-- OUR BLOG -->
-  <section class="our-blog container mx-auto flex flex-col py-35 gap-25 px-5 max-lg:pt-115 max-lg:mt-75">
+  <section id="blog" class="our-blog container mx-auto flex flex-col py-35 gap-25 px-5 max-lg:pt-115 max-lg:mt-75">
     <!-- Text Area -->
     <div class="flex justify-between w-1/1">
       <div class="grid gap-4">
@@ -672,7 +672,7 @@
   </section>
 
   <!-- TRIP PLANNERS -->
-  <section class="w-full overflow-hidden">
+  <section id="travel" class="w-full overflow-hidden pt-50 max-lg:pt-10 max-md:pt-0">
     <div class="container w-full mx-auto px-6">
       <!-- trip content -->
       <div class="flex max-lg:flex-col items-center gap-10 w-35/100 max-lg:w-full">
@@ -1178,7 +1178,7 @@
   <section class="bg-[#172432] pt-60 pb-35 flex justify-center max-md:mt-88 max-[1210px]:pt-25">
     <!-- our newstletter -->
     <div
-      class="flex max-[1210px]:flex-col max-[1210px]:w-[95%] justify-center py-15 px-20 max-[1210px]:px-10 max-[480px]:px-5 mx-5 absolute bg-white rounded-[26px] gap-25 max-[1210px]:gap-15 shadow-[0px_0px_4px_0px_#0000004D] max-md:pb-15 -mt-88  max-[1210px]:!-mt-119 max-[640px]:!-mt-139 max-sm:pb-35 max-[430px]:!-mt-133 max-[330px]:!-mt-148">
+      id="login" class="flex max-[1210px]:flex-col max-[1210px]:w-[95%] justify-center py-15 px-20 max-[1210px]:px-10 max-[480px]:px-5 mx-5 absolute bg-white rounded-[26px] gap-25 max-[1210px]:gap-15 shadow-[0px_0px_4px_0px_#0000004D] max-md:pb-15 -mt-88  max-[1210px]:!-mt-119 max-[640px]:!-mt-139 max-sm:pb-35 max-[430px]:!-mt-133 max-[330px]:!-mt-148">
       <!-- header -->
       <div>
         <span class="text-[64px] max-[1290px]:text-[54px] max-[430px]:text-[40px] text-[#767E86] font-[Playfair_Display]">Our Newsletter</span>
